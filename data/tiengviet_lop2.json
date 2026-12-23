@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn từ viết đúng quy tắc chính tả với âm đầu 'k':",
+    "options": ["kiên nhẫn", "ciên nhẫn", "kiên dẫn", "kỹ nưỡng"],
+    "answer": 0,
+    "explanation": "Trước 'i' viết 'k', từ viết đúng là 'kiên nhẫn'."
+  },
+  {
+    "id": 2,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Điền 'c' hay 'k' vào chỗ chấm: '...éo co, cây ...em'.",
+    "options": ["c và c", "k và k", "c và k", "k và c"],
+    "answer": 1,
+    "explanation": "Trước chữ 'e' đều viết âm 'k', nên ta viết 'kéo co, cây kem'."
+  },
+  {
+    "id": 3,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn từ viết đúng quy tắc 'g/gh':",
+    "options": ["gập ghềnh", "ghập gềnh", "gập gềnh", "ghập ghềnh"],
+    "answer": 0,
+    "explanation": "Trước 'â' viết 'g', trước 'ê' viết 'gh' -> 'gập ghềnh'."
+  },
+  {
+    "id": 4,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn từ viết đúng quy tắc 'ng/ngh':",
+    "options": ["nghành học", "ngỉ ngơi", "nghỉ ngơi", "ngề nghiệp"],
+    "answer": 2,
+    "explanation": "Trước 'i' viết 'ngh', trước 'ơ' viết 'ng' -> 'nghỉ ngơi'."
+  },
+  {
+    "id": 5,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào viết đúng chính tả với 'ch/tr'?",
+    "options": ["chường học", "trăm chỉ", "chanh giành", "chăm chỉ"],
+    "answer": 3,
+    "explanation": "'Chăm chỉ' viết bằng 'ch'. Các từ đúng phải là 'trường học', 'tranh giành'."
+  },
+  {
+    "id": 6,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào viết đúng chính tả với 's/x'?",
+    "options": ["sân trường", "xân trường", "xôi suối", "xâu xa"],
+    "answer": 0,
+    "explanation": "'Sân trường' viết đúng với 's'."
+  },
+  {
+    "id": 7,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào là từ chỉ sự vật?",
+    "options": ["chạy", "suối đá", "xinh đẹp", "nhảy múa"],
+    "answer": 1,
+    "explanation": "'Suối đá' là từ chỉ cảnh vật thiên nhiên (sự vật)."
+  },
+  {
+    "id": 8,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào là từ chỉ hoạt động?",
+    "options": ["chiếc cặp", "cao vút", "quét lớp", "hoa mận"],
+    "answer": 2,
+    "explanation": "'Quét lớp' chỉ hoạt động lao động của học sinh."
+  },
+  {
+    "id": 9,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào là từ chỉ đặc điểm?",
+    "options": ["cái bảng", "đọc sách", "cô giáo", "ấm áp"],
+    "answer": 3,
+    "explanation": "'Ấm áp' là từ chỉ đặc điểm, cảm giác về nhiệt độ hoặc tình cảm."
+  },
+  {
+    "id": 10,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Câu 'Bố em là bộ đội biên phòng.' thuộc mẫu câu nào?",
+    "options": ["Ai là gì?", "Ai làm gì?", "Ai thế nào?", "Câu hỏi"],
+    "answer": 0,
+    "explanation": "Có từ 'là' nối bộ phận chỉ người và bộ phận giới thiệu nghề nghiệp -> mẫu câu Ai là gì?"
+  },
+  {
+    "id": 11,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Câu 'Các bạn đang tưới cây hoa lan.' thuộc mẫu câu nào?",
+    "options": ["Ai là gì?", "Ai làm gì?", "Ai thế nào?", "Câu cảm"],
+    "answer": 1,
+    "explanation": "'đang tưới cây hoa lan' nêu hoạt động -> mẫu câu Ai làm gì?"
+  },
+  {
+    "id": 12,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Câu 'Con đường đến trường sạch đẹp.' thuộc mẫu câu nào?",
+    "options": ["Ai là gì?", "Ai làm gì?", "Ai thế nào?", "Câu hỏi"],
+    "answer": 2,
+    "explanation": "'sạch đẹp' nêu đặc điểm của con đường -> mẫu câu Ai thế nào?"
+  },
+  {
+    "id": 13,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Cuối câu hỏi thường đặt dấu câu nào?",
+    "options": ["Dấu chấm", "Dấu phẩy", "Dấu hai chấm", "Dấu chấm hỏi"],
+    "answer": 3,
+    "explanation": "Cuối câu dùng để hỏi luôn đặt dấu chấm hỏi (?)."
+  },
+  {
+    "id": 14,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Cuối câu kể 'Em yêu bản làng Sin Suối Hồ.' đặt dấu câu nào?",
+    "options": ["Dấu chấm", "Dấu chấm hỏi", "Dấu phẩy", "Dấu ngoặc kép"],
+    "answer": 0,
+    "explanation": "Cuối câu kể kết thúc bằng dấu chấm (.)."
+  },
+  {
+    "id": 15,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Dấu phẩy dùng trong câu 'Bàn học có sách, vở, bút.' để làm gì?",
+    "options": ["Kết thúc câu", "Ngăn cách các từ cùng chỉ sự vật", "Đặt câu hỏi", "Thể hiện cảm xúc"],
+    "answer": 1,
+    "explanation": "Dấu phẩy ngăn cách các từ liệt kê cùng loại (sách, vở, bút)."
+  },
+  {
+    "id": 16,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Học sinh lớp 2A chăm chỉ nghe giảng.', bộ phận trả lời cho câu hỏi 'Ai?' là:",
+    "options": ["chăm chỉ", "nghe giảng", "Học sinh lớp 2A", "lớp 2A chăm chỉ"],
+    "answer": 2,
+    "explanation": "'Học sinh lớp 2A' là bộ phận chỉ người thực hiện hoạt động."
+  },
+  {
+    "id": 17,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Mùa đông ở Lai Châu rất lạnh.', từ nào chỉ đặc điểm?",
+    "options": ["Mùa đông", "ở", "Lai Châu", "rất lạnh"],
+    "answer": 3,
+    "explanation": "'rất lạnh' tả đặc điểm thời tiết mùa đông."
+  },
+  {
+    "id": 18,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào chỉ đồ dùng học tập?",
+    "options": ["thước kẻ", "cái chổi", "bát cơm", "đôi dép"],
+    "answer": 0,
+    "explanation": "'Thước kẻ' dùng để kẻ vở, đo độ dài trong học tập."
+  },
+  {
+    "id": 19,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn từ chỉ hoạt động ở trường:",
+    "options": ["bảng xanh", "phát biểu", "quyển truyện", "sạch sẽ"],
+    "answer": 1,
+    "explanation": "'Phát biểu' là hoạt động học tập trong giờ học."
+  },
+  {
+    "id": 20,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Dòng nào chỉ gồm các từ chỉ sự vật?",
+    "options": ["chạy, nhảy, hát", "cao, thấp, gầy", "núi, rừng, suối", "học, đọc, viết"],
+    "answer": 2,
+    "explanation": "'Núi, rừng, suối' đều là từ chỉ sự vật trong tự nhiên."
+  },
+  {
+    "id": 21,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Dòng nào chỉ gồm các từ chỉ màu sắc?",
+    "options": ["to, nhỏ, dài", "đi, đứng, ngồi", "bàn, ghế, tủ", "đỏ, xanh, vàng"],
+    "answer": 3,
+    "explanation": "'Đỏ, xanh, vàng' đều là từ chỉ màu sắc."
+  },
+  {
+    "id": 22,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào trái nghĩa với từ 'chăm chỉ'?",
+    "options": ["lười biếng", "siêng năng", "cần cù", "nhanh nhẹn"],
+    "answer": 0,
+    "explanation": "Trái nghĩa với 'chăm chỉ' là 'lười biếng'."
+  },
+  {
+    "id": 23,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào trái nghĩa với từ 'sạch sẽ'?",
+    "options": ["gọn gàng", "bẩn thỉu", "ngăn nắp", "tươi tắn"],
+    "answer": 1,
+    "explanation": "Trái nghĩa với 'sạch sẽ' là 'bẩn thỉu'."
+  },
+  {
+    "id": 24,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Điền 'ch' hay 'tr' vào chỗ chấm: 'con ...uồn ...uồn'.",
+    "options": ["tr, tr", "tr, ch", "ch, ch", "s, s"],
+    "answer": 2,
+    "explanation": "'Con chuồn chuồn' bắt đầu bằng 'ch' ở cả hai tiếng."
+  },
+  {
+    "id": 25,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Điền 's' hay 'x' vào chỗ chấm: 'màu ...anh'.",
+    "options": ["s", "ch", "tr", "x"],
+    "answer": 3,
+    "explanation": "'Màu xanh' viết đúng với âm đầu 'x'."
+  },
+  {
+    "id": 26,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tên riêng của người và địa danh phải viết như thế nào?",
+    "options": ["Viết hoa chữ cái đầu mỗi tiếng", "Viết thường tất cả", "Chỉ viết hoa tiếng cuối", "Viết hoa tất cả các chữ cái"],
+    "answer": 0,
+    "explanation": "Tên riêng người và địa danh Việt Nam viết hoa chữ cái đầu của mỗi tiếng (ví dụ: Sin Suối Hồ)."
+  },
+  {
+    "id": 27,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn từ viết đúng chính tả với 's/x' chỉ sự kỹ lưỡng, thấu đáo:",
+    "options": ["sâu xắc", "sâu sắc", "xâu sắc", "xâu xắc"],
+    "answer": 1,
+    "explanation": "'Sâu sắc' viết bằng 's' ở cả hai tiếng."
+  },
+  {
+    "id": 28,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào chỉ người thân bên nội?",
+    "options": ["ông ngoại", "dì út", "ông nội", "cậu"],
+    "answer": 2,
+    "explanation": "'Ông nội' là người thân thuộc họ nội."
+  },
+  {
+    "id": 29,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Bạn Páo đang giúp mẹ nhặt rau.', bộ phận nào trả lời cho câu hỏi 'Làm gì?'?",
+    "options": ["Bạn Páo", "nhặt rau", "mẹ", "đang giúp mẹ nhặt rau"],
+    "answer": 3,
+    "explanation": "'đang giúp mẹ nhặt rau' nêu hoạt động của bạn Páo."
+  },
+  {
+    "id": 30,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Đọc câu: 'Hoa đào nở hồng rực trên sườn đồi.' Hoa đào có màu gì?",
+    "options": ["Hồng rực", "Trắng tinh", "Vàng tươi", "Xanh biếc"],
+    "answer": 0,
+    "explanation": "Câu văn tả hoa đào có màu 'hồng rực'."
+  },
+  {
+    "id": 31,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Trong câu 'Bông hoa địa lan trắng muốt, thơm ngát.', có mấy từ chỉ đặc điểm?",
+    "options": ["1 từ", "2 từ", "3 từ", "4 từ"],
+    "answer": 1,
+    "explanation": "Có 2 từ chỉ đặc điểm là 'trắng muốt' và 'thơm ngát'."
+  },
+  {
+    "id": 32,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Câu nào dưới đây là câu hỏi?",
+    "options": ["Em đã làm xong bài tập rồi.", "Hôm nay trời nắng đẹp quá!", "Chiều nay cậu có đá bóng không?", "Hãy giữ gìn vệ sinh lớp học."],
+    "answer": 2,
+    "explanation": "Câu có từ hỏi 'có... không' và dấu chấm hỏi cuối câu là câu hỏi."
+  },
+  {
+    "id": 33,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Đặt dấu phẩy vào vị trí đúng trong câu: 'Vào giờ ra chơi Lan Mây và Páo chơi nhảy dây.'",
+    "options": ["Sau chữ 'Vào'", "Sau chữ 'chơi'", "Sau chữ 'Mây'", "Sau chữ 'Lan'"],
+    "answer": 3,
+    "explanation": "Ngăn cách các tên riêng cùng liệt kê: 'Vào giờ ra chơi, Lan, Mây và Páo chơi nhảy dây.' (ngăn Lan và Mây bằng dấu phẩy)."
+  },
+  {
+    "id": 34,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Chọn cặp từ viết đúng chính tả hoàn toàn:",
+    "options": ["trồng trọt, chông chênh", "chồng trọt, tròng trênh", "trồng chọt, chông chênh", "chồng chọt, trông chênh"],
+    "answer": 0,
+    "explanation": "'Trồng trọt' viết với 'tr'; 'chông chênh' viết với 'ch'."
+  },
+  {
+    "id": 35,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Dòng nào chứa các từ ngữ chỉ tình cảm gia đình?",
+    "options": ["thầy cô, bảng đen, sân trường", "yêu thương, kính trọng, chăm sóc", "mây trắng, suối trong, đồi núi", "đọc sách, vẽ tranh, làm toán"],
+    "answer": 1,
+    "explanation": "'Yêu thương, kính trọng, chăm sóc' thể hiện tình cảm gắn bó trong gia đình."
+  },
+  {
+    "id": 36,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Đọc đoạn: 'Sớm mai, sương giăng trắng xóa trên thửa ruộng bậc thang. Một lúc sau, nắng lên, sương tan dần.' Sương tan khi nào?",
+    "options": ["Khi trời tối", "Khi gió thổi mạnh", "Khi nắng lên", "Khi mưa rơi"],
+    "answer": 2,
+    "explanation": "Đoạn văn nói rõ 'nắng lên, sương tan dần'."
+  },
+  {
+    "id": 37,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Câu 'Cô giáo lớp em rất hiền và tận tâm.' thuộc mẫu câu nào?",
+    "options": ["Ai là gì?", "Ai làm gì?", "Câu hỏi", "Ai thế nào?"],
+    "answer": 3,
+    "explanation": "'rất hiền và tận tâm' nêu đặc điểm, phẩm chất của cô giáo -> mẫu câu Ai thế nào?"
+  },
+  {
+    "id": 38,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Tìm bộ phận trả lời cho câu hỏi 'Là gì?' trong câu: 'Trường Sin Suối Hồ là ngôi nhà thứ hai của em.'",
+    "options": ["là ngôi nhà thứ hai của em", "Trường Sin Suối Hồ", "của em", "ngôi nhà"],
+    "answer": 0,
+    "explanation": "Bộ phận trả lời câu hỏi 'Là gì?' bắt đầu từ chữ 'là': 'là ngôi nhà thứ hai của em'."
+  },
+  {
+    "id": 39,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Sắp xếp các từ 'xếp / ngăn / sách / vở / em / nắp' thành câu hoàn chỉnh:",
+    "options": ["Sách vở ngăn nắp em xếp.", "Em xếp sách vở ngăn nắp.", "Ngăn nắp em sách vở xếp.", "Em ngăn nắp sách vở xếp."],
+    "answer": 1,
+    "explanation": "Câu đúng trật tự và rõ nghĩa: 'Em xếp sách vở ngăn nắp.'"
+  },
+  {
+    "id": 40,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Từ nào KHÔNG cùng nhóm với các từ còn lại?",
+    "options": ["vở ô li", "bút mực", "quả mận", "hộp bút"],
+    "answer": 2,
+    "explanation": "'Vở ô li, bút mực, hộp bút' là đồ dùng học tập; 'quả mận' là trái cây."
+  },
+  {
+    "id": 41,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Từ nào viết sai chính tả trong câu: 'Chú gấu đi qua chiếc cầu gỗ bên suối.'?",
+    "options": ["gấu", "suối", "gỗ", "Không có từ nào sai"],
+    "answer": 3,
+    "explanation": "Tất cả các từ trong câu đều viết đúng chính tả."
+  },
+  {
+    "id": 42,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Tìm từ trái nghĩa với 'cao' trong câu: 'Cây cổ thụ rất cao, còn bụi hoa rất ...'",
+    "options": ["thấp", "to", "lớn", "xanh"],
+    "answer": 0,
+    "explanation": "Từ trái nghĩa với 'cao' là 'thấp'."
+  },
+  {
+    "id": 43,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Trong câu 'Sáng thứ Hai, toàn trường làm lễ chào cờ.', dấu phẩy dùng để làm gì?",
+    "options": ["Nối hai câu hỏi", "Ngăn cách bộ phận chỉ thời gian với phần chính của câu", "Kết thúc câu", "Báo hiệu lời nói"],
+    "answer": 1,
+    "explanation": "'Sáng thứ Hai' là bộ phận chỉ thời gian, được ngăn cách bằng dấu phẩy."
+  },
+  {
+    "id": 44,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Khi viết tên 'lai châu', em cần sửa lại như thế nào cho đúng?",
+    "options": ["Lai châu", "lai Châu", "Lai Châu", "LAI châu"],
+    "answer": 2,
+    "explanation": "Tên địa danh viết hoa chữ cái đầu của mỗi tiếng: 'Lai Châu'."
+  },
+  {
+    "id": 45,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Chọn câu giới thiệu đúng theo mẫu 'Ai là gì?':",
+    "options": ["Dòng suối chảy róc rách.", "Em đang viết chính tả.", "Hoa đào rất đẹp.", "Mây là lớp trưởng lớp 2B."],
+    "answer": 3,
+    "explanation": "'Mây là lớp trưởng lớp 2B.' giới thiệu vai trò của bạn Mây theo mẫu 'Ai là gì?'."
+  },
+  {
+    "id": 46,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Đọc đoạn: 'Em thấy bạn làm rơi quyển vở nên nhặt lên và trả lại bạn. Bạn mỉm cười cảm ơn em.' Qua việc làm đó, em là người như thế nào?",
+    "options": ["Tốt bụng, biết quan tâm bạn", "Vội vàng, hấp tấp", "Hay quên", "Nhút nhát"],
+    "answer": 0,
+    "explanation": "Nhặt và trả đồ bị rơi giúp bạn thể hiện lòng tốt và sự quan tâm đến bạn bè."
+  },
+  {
+    "id": 47,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Tìm dòng viết đúng chính tả hoàn toàn (phân biệt s/x, ch/tr, ng/ngh):",
+    "options": ["xếp hàng, chăm ngoan, nghỉ ngơi, sẻ chia", "sếp hàng, trăm ngoan, nghỉ ngơi, sẻ chia", "xếp hàng, chăm ngoan, ngỉ ngơi, xẻ chia", "xếp hàng, trăm ngoan, nghỉ ngơi, xẻ chia"],
+    "answer": 0,
+    "explanation": "'Xếp hàng, chăm ngoan, nghỉ ngơi, sẻ chia' đều viết đúng chính tả."
+  },
+  {
+    "id": 48,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Câu nào dùng từ chỉ hoạt động phù hợp nhất để miêu tả giờ ăn bán trú?",
+    "options": ["Các bạn ngủ trưa trên bàn ăn.", "Các bạn xếp hàng rửa tay sạch sẽ rồi mới ăn cơm.", "Các bạn đá bóng giữa phòng ăn.", "Các bạn vứt giấy ra sàn nhà."],
+    "answer": 1,
+    "explanation": "Xếp hàng rửa tay sạch sẽ trước khi ăn là hoạt động đúng mực, giữ vệ sinh."
+  },
+  {
+    "id": 49,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Đọc câu: 'Bầu trời mùa thu trong xanh, gió thổi mát rượi.' Nếu muốn đổi thành câu hỏi về bầu trời, em viết thế nào?",
+    "options": ["Bầu trời mùa thu đẹp quá!", "Hãy nhìn bầu trời mùa thu đi.", "Bầu trời mùa thu có màu gì?", "Mùa thu có gió mát."],
+    "answer": 2,
+    "explanation": "Câu 'Bầu trời mùa thu có màu gì?' dùng đúng từ để hỏi và có dấu chấm hỏi."
+  },
+  {
+    "id": 50,
+    "grade": 2,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Trong câu 'Những chú chim nhỏ hót vang trên vòm cây.', nếu thay 'hót vang' bằng từ chỉ đặc điểm, câu mới có thể là:",
+    "options": ["Những chú chim nhỏ bay nhanh trên vòm cây.", "Những chú chim nhỏ đang ăn sâu.", "Những chú chim nhỏ là bạn của cây.", "Những chú chim nhỏ thật đáng yêu."],
+    "answer": 3,
+    "explanation": "'thật đáng yêu' là cụm từ chỉ đặc điểm (mẫu câu Ai thế nào?)."
+  }
+]

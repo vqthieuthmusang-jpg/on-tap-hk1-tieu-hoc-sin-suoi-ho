@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Phân số 3/4 viết dưới dạng số thập phân là:",
+    "options": ["0,75", "0,34", "0,25", "1,25"],
+    "answer": 0,
+    "explanation": "Ta chia 3 cho 4 được 0,75 (hoặc 3/4 = 75/100 = 0,75)."
+  },
+  {
+    "id": 2,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Hỗn số 2 1/5 viết thành phân số là:",
+    "options": ["7/5", "11/5", "10/5", "21/5"],
+    "answer": 1,
+    "explanation": "(2 × 5 + 1) / 5 = 11/5."
+  },
+  {
+    "id": 3,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Trong số thập phân 24,58, chữ số 8 thuộc hàng nào?",
+    "options": ["Hàng phần mười", "Hàng đơn vị", "Hàng phần trăm", "Hàng chục"],
+    "answer": 2,
+    "explanation": "Sau dấu phẩy: chữ số thứ nhất là phần mười (5), thứ hai là phần trăm (8)."
+  },
+  {
+    "id": 4,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số thập phân gồm 'bảy đơn vị, ba phần trăm' viết là:",
+    "options": ["7,3", "7,003", "70,3", "7,03"],
+    "answer": 3,
+    "explanation": "Hàng đơn vị là 7, hàng phần mười là 0, hàng phần trăm là 3 -> 7,03."
+  },
+  {
+    "id": 5,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số thập phân nào lớn nhất trong các số: 4,25 ; 4,5 ; 4,09 ; 4,48?",
+    "options": ["4,5", "4,25", "4,09", "4,48"],
+    "answer": 0,
+    "explanation": "Phần nguyên đều bằng 4. So sánh hàng phần mười: 5 > 4 > 2 > 0 nên 4,5 lớn nhất."
+  },
+  {
+    "id": 6,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Làm tròn số 12,64 đến hàng phần mười ta được:",
+    "options": ["12,7", "12,6", "13", "12,5"],
+    "answer": 1,
+    "explanation": "Chữ số hàng phần trăm là 4 (< 5) nên giữ nguyên hàng phần mười là 6 -> 12,6."
+  },
+  {
+    "id": 7,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 3,45 + 2,55 là:",
+    "options": ["5,9", "6,1", "6", "5,95"],
+    "answer": 2,
+    "explanation": "3,45 + 2,55 = 6,00 = 6."
+  },
+  {
+    "id": 8,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 8,4 - 2,9 là:",
+    "options": ["6,5", "5,6", "6,3", "5,5"],
+    "answer": 3,
+    "explanation": "8,4 - 2,9 = 5,5."
+  },
+  {
+    "id": 9,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép nhân 4,52 × 10 là:",
+    "options": ["45,2", "452", "0,452", "4,520"],
+    "answer": 0,
+    "explanation": "Nhân với 10, ta dịch dấu phẩy sang phải 1 chữ số -> 45,2."
+  },
+  {
+    "id": 10,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép chia 36,8 : 100 là:",
+    "options": ["3,68", "0,368", "368", "0,0368"],
+    "answer": 1,
+    "explanation": "Chia cho 100, ta dịch dấu phẩy sang trái 2 chữ số -> 0,368."
+  },
+  {
+    "id": 11,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép nhân 2,5 × 0,4 là:",
+    "options": ["10", "0,1", "1", "100"],
+    "answer": 2,
+    "explanation": "25 × 4 = 100; tách 2 chữ số sau dấu phẩy được 1,00 = 1."
+  },
+  {
+    "id": 12,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép chia 7,2 : 0,9 là:",
+    "options": ["0,8", "80", "9", "8"],
+    "answer": 3,
+    "explanation": "Chuyển thành 72 : 9 = 8."
+  },
+  {
+    "id": 13,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Phân số 2/5 viết thành tỉ số phần trăm là:",
+    "options": ["40%", "20%", "25%", "50%"],
+    "answer": 0,
+    "explanation": "2/5 = 40/100 = 40%."
+  },
+  {
+    "id": 14,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số thập phân 0,75 viết dưới dạng tỉ số phần trăm là:",
+    "options": ["7,5%", "75%", "0,75%", "750%"],
+    "answer": 1,
+    "explanation": "Nhân với 100 và thêm kí hiệu %: 0,75 = 75%."
+  },
+  {
+    "id": 15,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 ha (héc-ta) bằng bao nhiêu m²?",
+    "options": ["100 m²", "1 000 m²", "10 000 m²", "100 000 m²"],
+    "answer": 2,
+    "explanation": "1 ha = 1 hm² = 10 000 m²."
+  },
+  {
+    "id": 16,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 km² bằng bao nhiêu ha?",
+    "options": ["10 ha", "1 000 ha", "10 000 ha", "100 ha"],
+    "answer": 3,
+    "explanation": "1 km² = 1 000 000 m² = 100 ha."
+  },
+  {
+    "id": 17,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Công thức tính diện tích hình tam giác (đáy a, chiều cao h) là:",
+    "options": ["S = (a × h) : 2", "S = a × h", "S = (a + h) × 2", "S = a × a"],
+    "answer": 0,
+    "explanation": "Diện tích hình tam giác bằng độ dài đáy nhân chiều cao (cùng đơn vị) rồi chia cho 2."
+  },
+  {
+    "id": 18,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Diện tích hình tam giác có đáy 8 cm và chiều cao 5 cm là:",
+    "options": ["40 cm²", "20 cm²", "13 cm²", "26 cm²"],
+    "answer": 1,
+    "explanation": "S = (8 × 5) : 2 = 40 : 2 = 20 (cm²)."
+  },
+  {
+    "id": 19,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Công thức tính diện tích hình thang (hai đáy a, b; chiều cao h) là:",
+    "options": ["S = (a + b) × h", "S = a × b × h : 2", "S = (a + b) × h : 2", "S = (a - b) × h : 2"],
+    "answer": 2,
+    "explanation": "Diện tích hình thang bằng tổng độ dài hai đáy nhân với chiều cao rồi chia cho 2."
+  },
+  {
+    "id": 20,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Diện tích hình thang có đáy lớn 10 cm, đáy bé 6 cm và chiều cao 4 cm là:",
+    "options": ["64 cm²", "24 cm²", "28 cm²", "32 cm²"],
+    "answer": 3,
+    "explanation": "S = (10 + 6) × 4 : 2 = 16 × 2 = 32 (cm²)."
+  },
+  {
+    "id": 21,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Công thức tính chu vi hình tròn có bán kính r là:",
+    "options": ["C = r × 2 × 3,14", "C = r × r × 3,14", "C = r × 3,14", "C = r × 4"],
+    "answer": 0,
+    "explanation": "Chu vi hình tròn C = d × 3,14 = r × 2 × 3,14."
+  },
+  {
+    "id": 22,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Chu vi hình tròn có đường kính d = 10 cm là:",
+    "options": ["15,7 cm", "31,4 cm", "78,5 cm", "62,8 cm"],
+    "answer": 1,
+    "explanation": "C = 10 × 3,14 = 31,4 (cm)."
+  },
+  {
+    "id": 23,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Diện tích hình tròn có bán kính r = 10 cm là:",
+    "options": ["31,4 cm²", "62,8 cm²", "314 cm²", "100 cm²"],
+    "answer": 2,
+    "explanation": "S = r × r × 3,14 = 10 × 10 × 3,14 = 314 (cm²)."
+  },
+  {
+    "id": 24,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1/2 + 1/4 bằng phân số nào?",
+    "options": ["2/6", "1/6", "2/4", "3/4"],
+    "answer": 3,
+    "explanation": "Quy đồng: 1/2 = 2/4. Cộng: 2/4 + 1/4 = 3/4."
+  },
+  {
+    "id": 25,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "25% của 80 là bao nhiêu?",
+    "options": ["20", "15", "25", "40"],
+    "answer": 0,
+    "explanation": "25% của 80 = 80 × 25 : 100 = 20."
+  },
+  {
+    "id": 26,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "10% của 250 kg gạo là:",
+    "options": ["2,5 kg", "25 kg", "50 kg", "20 kg"],
+    "answer": 1,
+    "explanation": "250 : 10 = 25 (kg)."
+  },
+  {
+    "id": 27,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Đổi 3,5 tấn sang đơn vị kg:",
+    "options": ["350 kg", "35 000 kg", "3 500 kg", "305 kg"],
+    "answer": 2,
+    "explanation": "1 tấn = 1 000 kg nên 3,5 × 1 000 = 3 500 (kg)."
+  },
+  {
+    "id": 28,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Đổi 4 m 5 cm sang đơn vị mét:",
+    "options": ["4,5 m", "45 m", "4,005 m", "4,05 m"],
+    "answer": 3,
+    "explanation": "5 cm = 0,05 m nên 4 m 5 cm = 4,05 m."
+  },
+  {
+    "id": 29,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Phép nhân 3,2 × 0,01 có kết quả là:",
+    "options": ["0,032", "0,32", "32", "320"],
+    "answer": 0,
+    "explanation": "Nhân với 0,01 tương đương chia cho 100: dịch dấu phẩy sang trái 2 chữ số -> 0,032."
+  },
+  {
+    "id": 30,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Tỉ số phần trăm của 15 và 60 là:",
+    "options": ["20%", "25%", "30%", "40%"],
+    "answer": 1,
+    "explanation": "15 : 60 = 0,25 = 25%."
+  },
+  {
+    "id": 31,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tìm x biết: x × 0,5 = 4,2",
+    "options": ["2,1", "4,7", "8,4", "84"],
+    "answer": 2,
+    "explanation": "x = 4,2 : 0,5 = 4,2 × 2 = 8,4."
+  },
+  {
+    "id": 32,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một lớp học vùng cao có 40 học sinh, trong đó có 22 bạn nữ. Số bạn nữ chiếm bao nhiêu phần trăm cả lớp?",
+    "options": ["45%", "50%", "52%", "55%"],
+    "answer": 3,
+    "explanation": "22 : 40 = 0,55 = 55%."
+  },
+  {
+    "id": 33,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tính nhanh: 4,8 × 6,5 + 4,8 × 3,5 = ?",
+    "options": ["48", "4,8", "480", "45"],
+    "answer": 0,
+    "explanation": "4,8 × (6,5 + 3,5) = 4,8 × 10 = 48."
+  },
+  {
+    "id": 34,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một thửa ruộng bậc thang hình thang có đáy lớn 24 m, đáy bé 16 m, chiều cao 12 m. Diện tích thửa ruộng là:",
+    "options": ["480 m²", "240 m²", "200 m²", "260 m²"],
+    "answer": 1,
+    "explanation": "S = (24 + 16) × 12 : 2 = 40 × 6 = 240 (m²)."
+  },
+  {
+    "id": 35,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một bồn hoa hình tròn có bán kính 2 m. Diện tích bồn hoa là:",
+    "options": ["6,28 m²", "12,14 m²", "12,56 m²", "25,12 m²"],
+    "answer": 2,
+    "explanation": "S = 2 × 2 × 3,14 = 4 × 3,14 = 12,56 (m²)."
+  },
+  {
+    "id": 36,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Mua 4 kg chè khô hết 360 000 đồng. Hỏi mua 6,5 kg chè khô cùng loại hết bao nhiêu tiền?",
+    "options": ["540 000 đồng", "560 000 đồng", "590 000 đồng", "585 000 đồng"],
+    "answer": 3,
+    "explanation": "1 kg chè giá: 360 000 : 4 = 90 000 (đồng). 6,5 kg giá: 90 000 × 6,5 = 585 000 (đồng)."
+  },
+  {
+    "id": 37,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một hình tam giác có diện tích 45 cm² và độ dài đáy 15 cm. Chiều cao của hình tam giác là:",
+    "options": ["6 cm", "3 cm", "9 cm", "12 cm"],
+    "answer": 0,
+    "explanation": "Chiều cao = (S × 2) : đáy = (45 × 2) : 15 = 90 : 15 = 6 (cm)."
+  },
+  {
+    "id": 38,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Đổi hỗn số 3 2/5 sang số thập phân:",
+    "options": ["3,2", "3,4", "3,25", "3,5"],
+    "answer": 1,
+    "explanation": "2/5 = 0,4 nên 3 2/5 = 3,4."
+  },
+  {
+    "id": 39,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một chiếc áo ấm giá 200 000 đồng, được giảm giá 15% nhân dịp khuyến học. Số tiền được giảm là:",
+    "options": ["20 000 đồng", "25 000 đồng", "30 000 đồng", "35 000 đồng"],
+    "answer": 2,
+    "explanation": "Số tiền giảm: 200 000 × 15 : 100 = 30 000 (đồng)."
+  },
+  {
+    "id": 40,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tìm số dư của phép chia 12,5 : 4 nếu chỉ lấy đến 1 chữ số ở phần thập phân của thương:",
+    "options": ["0,5", "0,01", "1", "0,1"],
+    "answer": 3,
+    "explanation": "4 × 3,1 = 12,4. Số dư: 12,5 - 12,4 = 0,1."
+  },
+  {
+    "id": 41,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Giá trị của biểu thức 15,6 - 2,4 × 3,5 là:",
+    "options": ["7,2", "46,2", "8,2", "7,6"],
+    "answer": 0,
+    "explanation": "2,4 × 3,5 = 8,4. Sau đó 15,6 - 8,4 = 7,2."
+  },
+  {
+    "id": 42,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Biết 20% của một số là 18. Số đó là:",
+    "options": ["36", "90", "80", "100"],
+    "answer": 1,
+    "explanation": "Số đó là: 18 : 20 × 100 = 90."
+  },
+  {
+    "id": 43,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Đổi 2,4 ha sang đơn vị m²:",
+    "options": ["240 m²", "2 400 m²", "24 000 m²", "240 000 m²"],
+    "answer": 2,
+    "explanation": "1 ha = 10 000 m² nên 2,4 × 10 000 = 24 000 (m²)."
+  },
+  {
+    "id": 44,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Chu vi một chiếc giếng miệng tròn là 18,84 m. Đường kính của miệng giếng là:",
+    "options": ["3 m", "4 m", "5 m", "6 m"],
+    "answer": 3,
+    "explanation": "d = C : 3,14 = 18,84 : 3,14 = 6 (m)."
+  },
+  {
+    "id": 45,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một mảnh đất hình chữ nhật dài 12,5 m, rộng 8 m. Diện tích mảnh đất là:",
+    "options": ["100 m²", "1 000 m²", "96 m²", "41 m²"],
+    "answer": 0,
+    "explanation": "12,5 × 8 = 100 (m²)."
+  },
+  {
+    "id": 46,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Một mảnh vườn hình thang có tổng độ dài hai đáy là 50 m, chiều cao 18 m. Người ta dành 30% diện tích để trồng hoa địa lan. Diện tích trồng hoa là:",
+    "options": ["150 m²", "135 m²", "125 m²", "145 m²"],
+    "answer": 1,
+    "explanation": "Diện tích vườn: 50 × 18 : 2 = 450 (m²). Diện tích trồng hoa: 450 × 30 : 100 = 135 (m²)."
+  },
+  {
+    "id": 47,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Bánh xe đạp có bán kính 0,3 m. Khi bánh xe lăn đúng 100 vòng thì đi được quãng đường dài:",
+    "options": ["94,2 m", "18,84 m", "188,4 m", "314 m"],
+    "answer": 2,
+    "explanation": "Chu vi bánh xe: 0,3 × 2 × 3,14 = 1,884 (m). Đi 100 vòng được: 1,884 × 100 = 188,4 (m)."
+  },
+  {
+    "id": 48,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Nếu chuyển dấu phẩy của một số thập phân A sang bên phải 1 chữ số thì được số B lớn hơn số A là 21,6. Số thập phân A là:",
+    "options": ["2,16", "21,6", "3,4", "2,4"],
+    "answer": 3,
+    "explanation": "Dịch dấu phẩy sang phải 1 chữ số thì B gấp 10 lần A. Hiệu số phần: 10 - 1 = 9 phần. A = 21,6 : 9 = 2,4."
+  },
+  {
+    "id": 49,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Một cửa hàng bán 1 bao gạo được lãi 20% so với giá vốn. Biết giá vốn 1 bao là 450 000 đồng. Giá bán 1 bao gạo đó là:",
+    "options": ["540 000 đồng", "520 000 đồng", "500 000 đồng", "550 000 đồng"],
+    "answer": 0,
+    "explanation": "Tiền lãi: 450 000 × 20 : 100 = 90 000 (đồng). Giá bán: 450 000 + 90 000 = 540 000 (đồng)."
+  },
+  {
+    "id": 50,
+    "grade": 5,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Một hình chữ nhật có chiều dài 10 m, chiều rộng 6 m. Người ta cắt ở giữa một bồn hoa hình tròn có bán kính 2 m. Diện tích phần sân còn lại là:",
+    "options": ["48,44 m²", "47,44 m²", "46,56 m²", "45,44 m²"],
+    "answer": 1,
+    "explanation": "Diện tích hình chữ nhật: 10 × 6 = 60 m². Diện tích hình tròn: 2 × 2 × 3,14 = 12,56 m². Còn lại: 60 - 12,56 = 47,44 (m²)."
+  }
+]

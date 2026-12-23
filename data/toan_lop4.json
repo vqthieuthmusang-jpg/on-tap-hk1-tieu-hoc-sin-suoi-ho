@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Trong số 58 432, chữ số 8 thuộc hàng nào?",
+    "options": ["Hàng nghìn", "Hàng trăm", "Hàng chục nghìn", "Hàng chục"],
+    "answer": 0,
+    "explanation": "Từ phải sang trái: 2 (đơn vị), 3 (chục), 4 (trăm), 8 (nghìn), 5 (chục nghìn)."
+  },
+  {
+    "id": 2,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Giá trị của chữ số 6 trong số 364 125 là:",
+    "options": ["6 000", "60 000", "600 000", "600"],
+    "answer": 1,
+    "explanation": "Chữ số 6 ở hàng chục nghìn nên có giá trị là 60 000."
+  },
+  {
+    "id": 3,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số 'hai trăm linh năm nghìn không trăm mười bốn' viết là:",
+    "options": ["250 014", "205 140", "205 014", "200 514"],
+    "answer": 2,
+    "explanation": "Lớp nghìn là 205, lớp đơn vị là 014, ghép lại là 205 014."
+  },
+  {
+    "id": 4,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Làm tròn số 4 760 đến hàng trăm ta được:",
+    "options": ["4 700", "4 000", "5 000", "4 800"],
+    "answer": 3,
+    "explanation": "Chữ số hàng chục là 6 (>= 5) nên ta làm tròn lên thành 4 800."
+  },
+  {
+    "id": 5,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Làm tròn số 23 410 đến hàng nghìn ta được:",
+    "options": ["23 000", "24 000", "23 400", "20 000"],
+    "answer": 0,
+    "explanation": "Chữ số hàng trăm là 4 (< 5) nên ta làm tròn xuống thành 23 000."
+  },
+  {
+    "id": 6,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số chẵn lớn nhất có 4 chữ số là:",
+    "options": ["9 999", "9 998", "9 990", "8 888"],
+    "answer": 1,
+    "explanation": "Số chẵn có chữ số tận cùng là 0, 2, 4, 6, 8 nên số chẵn lớn nhất có 4 chữ số là 9 998."
+  },
+  {
+    "id": 7,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 yến bằng bao nhiêu kg?",
+    "options": ["100 kg", "1 000 kg", "10 kg", "5 kg"],
+    "answer": 2,
+    "explanation": "Theo bảng đơn vị đo khối lượng: 1 yến = 10 kg."
+  },
+  {
+    "id": 8,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 tạ bằng bao nhiêu kg?",
+    "options": ["10 kg", "1 000 kg", "50 kg", "100 kg"],
+    "answer": 3,
+    "explanation": "1 tạ = 10 yến = 100 kg."
+  },
+  {
+    "id": 9,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 tấn bằng bao nhiêu tạ?",
+    "options": ["10 tạ", "100 tạ", "1 000 tạ", "5 tạ"],
+    "answer": 0,
+    "explanation": "1 tấn = 10 tạ = 1 000 kg."
+  },
+  {
+    "id": 10,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 m² bằng bao nhiêu dm²?",
+    "options": ["10 dm²", "100 dm²", "1 000 dm²", "10 000 dm²"],
+    "answer": 1,
+    "explanation": "Hai đơn vị đo diện tích liền kề hơn kém nhau 100 lần: 1 m² = 100 dm²."
+  },
+  {
+    "id": 11,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 dm² bằng bao nhiêu cm²?",
+    "options": ["10 cm²", "1 000 cm²", "100 cm²", "10 000 cm²"],
+    "answer": 2,
+    "explanation": "1 dm² = 100 cm²."
+  },
+  {
+    "id": 12,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 phút bằng bao nhiêu giây?",
+    "options": ["100 giây", "30 giây", "24 giây", "60 giây"],
+    "answer": 3,
+    "explanation": "1 phút = 60 giây."
+  },
+  {
+    "id": 13,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 thế kỉ bằng bao nhiêu năm?",
+    "options": ["100 năm", "10 năm", "1 000 năm", "50 năm"],
+    "answer": 0,
+    "explanation": "Một thế kỉ gồm 100 năm."
+  },
+  {
+    "id": 14,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Góc nhọn là góc như thế nào?",
+    "options": ["Bằng góc vuông", "Bé hơn góc vuông", "Lớn hơn góc vuông", "Bằng hai góc vuông"],
+    "answer": 1,
+    "explanation": "Góc nhọn có số đo lớn hơn 0° và bé hơn 90° (bé hơn góc vuông)."
+  },
+  {
+    "id": 15,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Góc bẹt bằng bao nhiêu góc vuông?",
+    "options": ["1 góc vuông", "3 góc vuông", "2 góc vuông", "4 góc vuông"],
+    "answer": 2,
+    "explanation": "Góc bẹt có số đo 180°, bằng 2 góc vuông (90° + 90°)."
+  },
+  {
+    "id": 16,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Góc tù là góc có đặc điểm gì?",
+    "options": ["Bé hơn góc vuông", "Bằng góc vuông", "Bằng góc bẹt", "Lớn hơn góc vuông và bé hơn góc bẹt"],
+    "answer": 3,
+    "explanation": "Góc tù lớn hơn 90° và bé hơn 180°."
+  },
+  {
+    "id": 17,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Hai đường thẳng song song thì có đặc điểm gì?",
+    "options": ["Không bao giờ cắt nhau", "Cắt nhau tạo góc vuông", "Trùng khít lên nhau", "Cắt nhau tại 2 điểm"],
+    "answer": 0,
+    "explanation": "Hai đường thẳng song song cùng nằm trong một mặt phẳng và không bao giờ cắt nhau."
+  },
+  {
+    "id": 18,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số trung bình cộng của 12 và 18 là:",
+    "options": ["14", "15", "16", "30"],
+    "answer": 1,
+    "explanation": "(12 + 18) : 2 = 30 : 2 = 15."
+  },
+  {
+    "id": 19,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số trung bình cộng của 10, 20 và 30 là:",
+    "options": ["15", "25", "20", "60"],
+    "answer": 2,
+    "explanation": "(10 + 20 + 30) : 3 = 60 : 3 = 20."
+  },
+  {
+    "id": 20,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 3 450 + 2 550 là:",
+    "options": ["5 000", "5 900", "6 100", "6 000"],
+    "answer": 3,
+    "explanation": "3 450 + 2 550 = 6 000."
+  },
+  {
+    "id": 21,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 8 000 - 2 400 là:",
+    "options": ["5 600", "6 600", "5 400", "6 400"],
+    "answer": 0,
+    "explanation": "8 000 - 2 000 = 6 000; 6 000 - 400 = 5 600."
+  },
+  {
+    "id": 22,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép nhân 45 × 100 là:",
+    "options": ["450", "4 500", "45 000", "4 050"],
+    "answer": 1,
+    "explanation": "Nhân với 100 ta viết thêm hai chữ số 0 vào bên phải: 4 500."
+  },
+  {
+    "id": 23,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép chia 36 000 : 1 000 là:",
+    "options": ["360", "3 600", "36", "3"],
+    "answer": 2,
+    "explanation": "Chia cho 1 000 ta bớt đi ba chữ số 0 ở tận cùng: 36."
+  },
+  {
+    "id": 24,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Nhân nhẩm 23 × 11 ta được:",
+    "options": ["243", "263", "233", "253"],
+    "answer": 3,
+    "explanation": "Quy tắc nhân 11 với số có 2 chữ số: 2 + 3 = 5, viết giữa 2 và 3 được 253."
+  },
+  {
+    "id": 25,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Hình bình hành có cặp cạnh đối diện như thế nào?",
+    "options": ["Song song và bằng nhau", "Vuông góc với nhau", "Cắt nhau tại 1 điểm", "Không bằng nhau"],
+    "answer": 0,
+    "explanation": "Hình bình hành có hai cặp cạnh đối diện song song và bằng nhau."
+  },
+  {
+    "id": 26,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "5 tấn 30 kg bằng bao nhiêu kg?",
+    "options": ["530 kg", "5 030 kg", "5 300 kg", "50 030 kg"],
+    "answer": 1,
+    "explanation": "5 tấn = 5 000 kg. Cộng thêm 30 kg được 5 030 kg."
+  },
+  {
+    "id": 27,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Năm 2026 thuộc thế kỉ nào?",
+    "options": ["Thế kỉ XIX", "Thế kỉ XX", "Thế kỉ XXI", "Thế kỉ XXII"],
+    "answer": 2,
+    "explanation": "Từ năm 2001 đến 2100 thuộc thế kỉ XXI (21)."
+  },
+  {
+    "id": 28,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Tính chất giao hoán của phép cộng là:",
+    "options": ["a + 0 = a", "(a + b) + c = a + (b + c)", "a - b = b - a", "a + b = b + a"],
+    "answer": 3,
+    "explanation": "Khi đổi chỗ các số hạng trong một tổng thì tổng không thay đổi: a + b = b + a."
+  },
+  {
+    "id": 29,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép nhân 125 × 8 là:",
+    "options": ["1 000", "900", "1 200", "800"],
+    "answer": 0,
+    "explanation": "Đây là cặp số nhân quen thuộc rất hữu ích khi tính nhanh: 125 × 8 = 1 000."
+  },
+  {
+    "id": 30,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Diện tích hình vuông có cạnh 7 dm là:",
+    "options": ["28 dm²", "49 dm²", "14 dm²", "42 dm²"],
+    "answer": 1,
+    "explanation": "Diện tích hình vuông = cạnh × cạnh = 7 × 7 = 49 (dm²)."
+  },
+  {
+    "id": 31,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tổng của hai số là 40, hiệu của hai số đó là 10. Số lớn là:",
+    "options": ["15", "20", "25", "30"],
+    "answer": 2,
+    "explanation": "Số lớn = (Tổng + Hiệu) : 2 = (40 + 10) : 2 = 25."
+  },
+  {
+    "id": 32,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tổng của hai số là 56, hiệu của hai số đó là 12. Số bé là:",
+    "options": ["34", "24", "20", "22"],
+    "answer": 3,
+    "explanation": "Số bé = (Tổng - Hiệu) : 2 = (56 - 12) : 2 = 44 : 2 = 22."
+  },
+  {
+    "id": 33,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Trung bình cộng của 3 số là 25. Tổng của 3 số đó là:",
+    "options": ["75", "50", "100", "28"],
+    "answer": 0,
+    "explanation": "Tổng = Trung bình cộng × số số hạng = 25 × 3 = 75."
+  },
+  {
+    "id": 34,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Đổi 4 m² 25 dm² sang đơn vị dm²:",
+    "options": ["4250 dm²", "425 dm²", "4025 dm²", "65 dm²"],
+    "answer": 1,
+    "explanation": "4 m² = 400 dm². Cộng thêm 25 dm² ta được 425 dm²."
+  },
+  {
+    "id": 35,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tính nhanh: 37 × 25 + 63 × 25 = ?",
+    "options": ["250", "2 000", "2 500", "3 500"],
+    "answer": 2,
+    "explanation": "(37 + 63) × 25 = 100 × 25 = 2 500."
+  },
+  {
+    "id": 36,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Khi kim đồng hồ chỉ đúng 3 giờ chiều, hai kim đồng hồ tạo thành góc gì?",
+    "options": ["Góc nhọn", "Góc tù", "Góc bẹt", "Góc vuông"],
+    "answer": 3,
+    "explanation": "Lúc 3 giờ đúng, kim giờ chỉ số 3, kim phút chỉ số 12 tạo thành góc 90° (góc vuông)."
+  },
+  {
+    "id": 37,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Khi kim đồng hồ chỉ đúng 6 giờ tối, hai kim tạo thành góc gì?",
+    "options": ["Góc bẹt", "Góc vuông", "Góc tù", "Góc nhọn"],
+    "answer": 0,
+    "explanation": "Kim giờ chỉ số 6 và kim phút chỉ số 12 nằm thẳng hàng ngược chiều nhau, tạo góc bẹt (180°)."
+  },
+  {
+    "id": 38,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Kết quả của phép chia 1 248 : 24 là:",
+    "options": ["51", "52", "42", "54"],
+    "answer": 1,
+    "explanation": "124 : 24 = 5 (dư 4), hạ 8 được 48 : 24 = 2. Kết quả là 52."
+  },
+  {
+    "id": 39,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Kết quả của phép nhân 134 × 25 là:",
+    "options": ["3 250", "3 450", "3 350", "3 150"],
+    "answer": 2,
+    "explanation": "134 × 20 = 2 680; 134 × 5 = 670. Tổng là 2 680 + 670 = 3 350."
+  },
+  {
+    "id": 40,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một xã vùng cao thu hoạch được 3 tạ 40 kg chè ở đợt một và 2 tạ 60 kg chè ở đợt hai. Cả hai đợt thu hoạch được:",
+    "options": ["500 kg", "6 tạ 10 kg", "5 tạ 80 kg", "600 kg (6 tạ)"],
+    "answer": 3,
+    "explanation": "340 kg + 260 kg = 600 kg = 6 tạ."
+  },
+  {
+    "id": 41,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Bốn xe chở gạo vào trường bán trú: xe 1 chở 15 tạ, xe 2 chở 18 tạ, xe 3 chở 21 tạ, xe 4 chở 14 tạ. Trung bình mỗi xe chở:",
+    "options": ["17 tạ", "16 tạ", "18 tạ", "15 tạ"],
+    "answer": 0,
+    "explanation": "Tổng 4 xe: 15 + 18 + 21 + 14 = 68 (tạ). Trung bình: 68 : 4 = 17 (tạ)."
+  },
+  {
+    "id": 42,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Dãy số tự nhiên liên tiếp có số đầu là 998 thì 3 số tiếp theo là:",
+    "options": ["999, 1001, 1002", "999, 1000, 1001", "1000, 1001, 1002", "997, 996, 995"],
+    "answer": 1,
+    "explanation": "Mỗi số tự nhiên liên tiếp hơn kém nhau 1 đơn vị: 998, 999, 1000, 1001."
+  },
+  {
+    "id": 43,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một phòng học hình chữ nhật dài 8 m, rộng 6 m. Diện tích phòng học tính theo dm² là:",
+    "options": ["48 dm²", "480 dm²", "4 800 dm²", "2 800 dm²"],
+    "answer": 2,
+    "explanation": "Diện tích = 8 × 6 = 48 (m²). Đổi 48 m² = 4 800 dm²."
+  },
+  {
+    "id": 44,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "3 giờ 20 phút bằng bao nhiêu phút?",
+    "options": ["180 phút", "320 phút", "190 phút", "200 phút"],
+    "answer": 3,
+    "explanation": "3 giờ = 180 phút. 180 + 20 = 200 phút."
+  },
+  {
+    "id": 45,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Số chẵn liền trước số 1 000 là:",
+    "options": ["998", "999", "996", "1 002"],
+    "answer": 0,
+    "explanation": "Hai số chẵn liên tiếp hơn kém nhau 2 đơn vị: 1 000 - 2 = 998."
+  },
+  {
+    "id": 46,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Chu vi một mảnh vườn hình chữ nhật là 64 m. Chiều dài hơn chiều rộng 8 m. Diện tích mảnh vườn là:",
+    "options": ["240 m²", "260 m²", "256 m²", "220 m²"],
+    "answer": 0,
+    "explanation": "Nửa chu vi = 64 : 2 = 32 m. Chiều dài = (32 + 8) : 2 = 20 m; chiều rộng = 12 m. Diện tích = 20 × 12 = 240 (m²)."
+  },
+  {
+    "id": 47,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Hiện nay tổng số tuổi của hai anh em là 26 tuổi. Anh hơn em 6 tuổi. Hỏi 3 năm nữa em bao nhiêu tuổi?",
+    "options": ["10 tuổi", "13 tuổi", "16 tuổi", "19 tuổi"],
+    "answer": 1,
+    "explanation": "Tuổi em hiện nay: (26 - 6) : 2 = 10 (tuổi). Ba năm nữa em: 10 + 3 = 13 (tuổi)."
+  },
+  {
+    "id": 48,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Một cửa hàng ngày đầu bán 120 kg gạo, ngày thứ hai bán gấp đôi ngày đầu, ngày thứ ba bán bằng trung bình cộng hai ngày đầu. Cả 3 ngày bán được:",
+    "options": ["360 kg", "480 kg", "540 kg", "600 kg"],
+    "answer": 2,
+    "explanation": "Ngày 2: 240 kg. Ngày 3: (120 + 240) : 2 = 180 kg. Tổng 3 ngày: 120 + 240 + 180 = 540 (kg)."
+  },
+  {
+    "id": 49,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Tính nhanh giá trị biểu thức: 125 × 4 × 8 × 25 = ?",
+    "options": ["10 000", "25 000", "50 000", "100 000"],
+    "answer": 3,
+    "explanation": "Ghép nhóm: (125 × 8) × (4 × 25) = 1 000 × 100 = 100 000."
+  },
+  {
+    "id": 50,
+    "grade": 4,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Một sân trường hình chữ nhật có chiều dài 40 m, chiều rộng 25 m. Người ta lát sân bằng gạch vuông cạnh 5 dm. Cần số viên gạch là:",
+    "options": ["4 000 viên", "400 viên", "2 000 viên", "8 000 viên"],
+    "answer": 0,
+    "explanation": "Diện tích sân: 40 × 25 = 1 000 m² = 100 000 dm². Diện tích 1 viên gạch: 5 × 5 = 25 dm². Số viên: 100 000 : 25 = 4 000 (viên)."
+  }
+]

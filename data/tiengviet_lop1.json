@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong tiếng 'cá', âm đầu là âm gì?",
+    "options": ["c", "a", "s", "k"],
+    "answer": 0,
+    "explanation": "Tiếng 'cá' gồm âm đầu 'c', âm chính 'a' và dấu sắc."
+  },
+  {
+    "id": 2,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tiếng 'mẹ' có dấu thanh nào?",
+    "options": ["Dấu sắc", "Dấu nặng", "Dấu huyền", "Dấu hỏi"],
+    "answer": 1,
+    "explanation": "Dấu chấm nhỏ ở dưới chữ 'e' trong tiếng 'mẹ' là dấu nặng."
+  },
+  {
+    "id": 3,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chữ cái nào ghép với âm 'e, ê, i' khi viết âm /k/?",
+    "options": ["c", "q", "k", "g"],
+    "answer": 2,
+    "explanation": "Theo quy tắc chính tả, âm 'k' đi với các chữ e, ê, i."
+  },
+  {
+    "id": 4,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Điền âm đúng vào chỗ chấm: '...i học' (chỉ việc đi đến trường).",
+    "options": ["b", "t", "g", "đ"],
+    "answer": 3,
+    "explanation": "Ta viết đúng là 'đi học'."
+  },
+  {
+    "id": 5,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn từ viết đúng chính tả (phân biệt c/k):",
+    "options": ["cái kẹo", "cái cẹo", "kái kẹo", "kái cẹo"],
+    "answer": 0,
+    "explanation": "Trước 'a' viết 'c', trước 'e' viết 'k' nên viết đúng là 'cái kẹo'."
+  },
+  {
+    "id": 6,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tiếng 'hoa' có vần gì?",
+    "options": ["ao", "oa", "ua", "ia"],
+    "answer": 1,
+    "explanation": "Tiếng 'hoa' gồm âm đầu 'h' và vần 'oa'."
+  },
+  {
+    "id": 7,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong các tiếng sau, tiếng nào chứa vần 'an'?",
+    "options": ["cá", "gà", "bàn", "mũ"],
+    "answer": 2,
+    "explanation": "Tiếng 'bàn' gồm âm 'b', vần 'an' và dấu huyền."
+  },
+  {
+    "id": 8,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào chỉ người trong gia đình?",
+    "options": ["quyển vở", "cái bàn", "con gà", "ông bà"],
+    "answer": 3,
+    "explanation": "'Ông bà' là từ chỉ người thân trong gia đình."
+  },
+  {
+    "id": 9,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Điền âm đúng vào chỗ chấm: 'con ...à' (chỉ loài gia cầm gáy sáng).",
+    "options": ["g", "gh", "k", "c"],
+    "answer": 0,
+    "explanation": "Trước chữ 'a' ta viết 'g': con gà."
+  },
+  {
+    "id": 10,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn từ viết đúng chính tả (phân biệt g/gh):",
+    "options": ["cái gế", "cái ghế", "cái gể", "kái ghế"],
+    "answer": 1,
+    "explanation": "Trước chữ 'ê' ta phải viết 'gh': cái ghế."
+  },
+  {
+    "id": 11,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tiếng 'suối' có vần gì?",
+    "options": ["ôi", "ơi", "uôi", "ưoi"],
+    "answer": 2,
+    "explanation": "Tiếng 'suối' gồm âm đầu 's', vần 'uôi' và dấu sắc."
+  },
+  {
+    "id": 12,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Bé vẽ hoa đào.', ai đang vẽ hoa đào?",
+    "options": ["Mẹ", "Bà", "Cô", "Bé"],
+    "answer": 3,
+    "explanation": "Câu nói rõ người vẽ hoa đào là 'Bé'."
+  },
+  {
+    "id": 13,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tiếng nào chứa vần 'ao'?",
+    "options": ["đào", "cây", "hoa", "nụ"],
+    "answer": 0,
+    "explanation": "Tiếng 'đào' gồm âm đầu 'đ', vần 'ao' và dấu huyền."
+  },
+  {
+    "id": 14,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn tiếng ghép với 'bút' để tạo từ đúng chỉ đồ dùng học tập:",
+    "options": ["bàn", "chì", "nước", "hoa"],
+    "answer": 1,
+    "explanation": "'Bút chì' là đồ dùng học tập quen thuộc của học sinh."
+  },
+  {
+    "id": 15,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Điền 'ng' hay 'ngh' vào chỗ chấm: 'lắng ...e'.",
+    "options": ["ng", "g", "ngh", "gh"],
+    "answer": 2,
+    "explanation": "Trước chữ 'e' ta viết 'ngh': lắng nghe."
+  },
+  {
+    "id": 16,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tiếng 'mận' có vần gì?",
+    "options": ["an", "ăn", "en", "ân"],
+    "answer": 3,
+    "explanation": "Tiếng 'mận' gồm âm đầu 'm', vần 'ân' và dấu nặng."
+  },
+  {
+    "id": 17,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào chỉ đồ dùng ở lớp học?",
+    "options": ["bảng đen", "con suối", "đám mây", "quả na"],
+    "answer": 0,
+    "explanation": "'Bảng đen' là đồ dùng quen thuộc trong lớp học."
+  },
+  {
+    "id": 18,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong tiếng 'nơ', dấu thanh là dấu gì?",
+    "options": ["Dấu huyền", "Không có dấu (thanh ngang)", "Dấu sắc", "Dấu hỏi"],
+    "answer": 1,
+    "explanation": "Tiếng 'nơ' không ghi dấu thanh, đó là thanh ngang."
+  },
+  {
+    "id": 19,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn tiếng chứa vần 'ơi':",
+    "options": ["tôi", "cái", "chơi", "mưa"],
+    "answer": 2,
+    "explanation": "Tiếng 'chơi' gồm âm đầu 'ch' và vần 'ơi'."
+  },
+  {
+    "id": 20,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn từ viết đúng chính tả (phân biệt ng/ngh):",
+    "options": ["con ngé", "kon nghé", "kon ngé", "con nghé"],
+    "answer": 3,
+    "explanation": "Trước 'o' viết 'c', trước 'e' viết 'ngh': con nghé."
+  },
+  {
+    "id": 21,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tiếng nào bắt đầu bằng âm 'tr'?",
+    "options": ["trường", "cháo", "chuối", "chân"],
+    "answer": 0,
+    "explanation": "Tiếng 'trường' bắt đầu bằng âm 'tr'."
+  },
+  {
+    "id": 22,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn tiếng ghép với 'hoa' để tạo tên một loài hoa vùng cao:",
+    "options": ["bàn", "đào", "chân", "sách"],
+    "answer": 1,
+    "explanation": "'Hoa đào' là loài hoa đẹp nở vào mùa xuân ở Sin Suối Hồ."
+  },
+  {
+    "id": 23,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Cô giáo dạy em đọc bài.', em được cô giáo dạy gì?",
+    "options": ["Vẽ tranh", "Múa hát", "Đọc bài", "Bơi lội"],
+    "answer": 2,
+    "explanation": "Câu viết rõ 'Cô giáo dạy em đọc bài'."
+  },
+  {
+    "id": 24,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chữ cái nào là nguyên âm?",
+    "options": ["b", "m", "t", "a"],
+    "answer": 3,
+    "explanation": "'a' là nguyên âm; b, m, t là các phụ âm."
+  },
+  {
+    "id": 25,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tiếng nào có dấu hỏi?",
+    "options": ["tổ", "tố", "tồ", "tỗ"],
+    "answer": 0,
+    "explanation": "Tiếng 'tổ' mang dấu hỏi."
+  },
+  {
+    "id": 26,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào chỉ con vật?",
+    "options": ["hoa lan", "con trâu", "quả cam", "quyển sách"],
+    "answer": 1,
+    "explanation": "'Con trâu' là từ chỉ con vật gần gũi với nhà nông."
+  },
+  {
+    "id": 27,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Điền vần thích hợp vào chỗ chấm: 'cây c...' (chỉ cây có quả ăn ngọt, gai nhọn).",
+    "options": ["om", "an", "am", "on"],
+    "answer": 2,
+    "explanation": "'Cây cam' có vần 'am' trong tiếng 'cam'."
+  },
+  {
+    "id": 28,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Sáng nay trời se lạnh.', buổi sáng thời tiết như thế nào?",
+    "options": ["Nắng gắt", "Mưa to", "Rất nóng", "Se lạnh"],
+    "answer": 3,
+    "explanation": "Câu cho biết buổi sáng trời 'se lạnh'."
+  },
+  {
+    "id": 29,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tiếng 'nương' chứa vần gì?",
+    "options": ["ương", "uông", "ăng", "ông"],
+    "answer": 0,
+    "explanation": "Tiếng 'nương' gồm âm đầu 'n' và vần 'ương'."
+  },
+  {
+    "id": 30,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn tiếng ghép với 'quần' để chỉ trang phục mùa đông:",
+    "options": ["vở", "áo", "ghế", "bát"],
+    "answer": 1,
+    "explanation": "'Quần áo' là từ ghép quen thuộc chỉ trang phục."
+  },
+  {
+    "id": 31,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Câu nào dưới đây viết đúng quy tắc chính tả?",
+    "options": ["Bé đi cể chuyện.", "Bé ghi bài vào bở.", "Bé kẻ vở ngay ngắn.", "Con nghỗng bơi trên ao."],
+    "answer": 2,
+    "explanation": "'Bé kẻ vở ngay ngắn' viết đúng chính tả (k trước e). Các câu kia sai 'cể', 'bở', 'nghỗng'."
+  },
+  {
+    "id": 32,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Đọc câu: 'Trên đồi, hoa địa lan nở rộ.' Hoa địa lan nở ở đâu?",
+    "options": ["Dưới suối", "Trong lớp", "Trên bàn", "Trên đồi"],
+    "answer": 3,
+    "explanation": "Câu văn nêu rõ hoa địa lan nở 'trên đồi'."
+  },
+  {
+    "id": 33,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Từ nào khác loại với các từ còn lại?",
+    "options": ["bút mực", "hoa đào", "hoa lan", "hoa mận"],
+    "answer": 0,
+    "explanation": "'Hoa đào, hoa lan, hoa mận' đều chỉ các loài hoa; 'bút mực' là đồ dùng học tập."
+  },
+  {
+    "id": 34,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Sắp xếp các tiếng 'học / em / chăm / chỉ' thành câu đúng:",
+    "options": ["Chăm chỉ em học.", "Em chăm chỉ học.", "Học chăm em chỉ.", "Em chỉ học chăm."],
+    "answer": 1,
+    "explanation": "Câu đúng nghĩa và đúng trật tự là: 'Em chăm chỉ học.'"
+  },
+  {
+    "id": 35,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Trong tiếng 'nghiêng', âm đầu là gì?",
+    "options": ["g", "ng", "ngh", "nh"],
+    "answer": 2,
+    "explanation": "Trước vần 'iêng' bắt đầu bằng 'i', ta dùng âm đầu 'ngh'."
+  },
+  {
+    "id": 36,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Chọn từ thích hợp điền vào chỗ chấm: 'Đàn cá ... lội dưới suối.'",
+    "options": ["chạy", "bay", "nhảy", "bơi"],
+    "answer": 3,
+    "explanation": "Hoạt động của cá ở dưới nước là 'bơi'."
+  },
+  {
+    "id": 37,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Dòng nào gồm toàn tiếng có dấu ngã?",
+    "options": ["gỗ, vẽ, sữa", "cỏ, mỏ, vỏ", "bà, gà, cà", "cá, lá, má"],
+    "answer": 0,
+    "explanation": "Các tiếng 'gỗ, vẽ, sữa' đều mang dấu ngã (~)."
+  },
+  {
+    "id": 38,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Đọc đoạn: 'Giờ ra chơi, các bạn rủ nhau đá cầu.' Các bạn đá cầu vào lúc nào?",
+    "options": ["Giờ vào học", "Giờ ra chơi", "Buổi tối", "Giờ ăn trưa"],
+    "answer": 1,
+    "explanation": "Đoạn văn nói rõ hoạt động diễn ra vào 'giờ ra chơi'."
+  },
+  {
+    "id": 39,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Điền âm đầu đúng vào chỗ chấm: 'cái ...éo' (dụng cụ cắt giấy).",
+    "options": ["c", "q", "k", "g"],
+    "answer": 2,
+    "explanation": "Trước 'e' ta viết âm 'k': cái kéo."
+  },
+  {
+    "id": 40,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Tiếng nào chứa vần 'ươn'?",
+    "options": ["đường", "bướm", "sương", "vườn"],
+    "answer": 3,
+    "explanation": "Tiếng 'vườn' có vần 'ươn' (kết thúc bằng n, không phải ng/m)."
+  },
+  {
+    "id": 41,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Chọn tiếng thích hợp điền vào chỗ chấm: 'Mùa đông, em mặc áo ... đi học.'",
+    "options": ["ấm", "ướt", "rách", "bẩn"],
+    "answer": 0,
+    "explanation": "Mùa đông trời lạnh, chúng ta cần mặc áo ấm."
+  },
+  {
+    "id": 42,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Câu nào kết thúc đúng dấu câu?",
+    "options": ["Em thích học Toán?", "Em rất thích học Toán.", "Bàn học của em ở đâu.", "Chào cô giáo ạ?"],
+    "answer": 1,
+    "explanation": "Câu kể 'Em rất thích học Toán.' kết thúc bằng dấu chấm."
+  },
+  {
+    "id": 43,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Đọc câu: 'Páo và Mây cùng đi học dưới nắng sớm.' Có mấy bạn đi học?",
+    "options": ["1 bạn", "3 bạn", "2 bạn", "4 bạn"],
+    "answer": 2,
+    "explanation": "Hai bạn được nhắc đến là Páo và Mây."
+  },
+  {
+    "id": 44,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Ghép các tiếng nào sau đây thành từ có nghĩa chỉ nơi học tập của em?",
+    "options": ["lớp + cây", "sân + cá", "bàn + đá", "trường + học"],
+    "answer": 3,
+    "explanation": "Hai tiếng 'trường' và 'học' ghép thành từ 'trường học'."
+  },
+  {
+    "id": 45,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Tìm tiếng có vần 'ên' trong câu: 'Em luôn giữ gìn sách vở bền đẹp.'",
+    "options": ["bền", "sách", "đẹp", "giữ"],
+    "answer": 0,
+    "explanation": "Tiếng 'bền' gồm âm đầu 'b', vần 'ên' và dấu huyền."
+  },
+  {
+    "id": 46,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Đọc câu: 'Chiều về, khói bếp nhà sàn bay lên giữa sườn núi xanh.' Khung cảnh được tả vào buổi nào?",
+    "options": ["Buổi sáng", "Buổi chiều", "Buổi trưa", "Ban đêm"],
+    "answer": 1,
+    "explanation": "Cụm từ mở đầu 'Chiều về' cho biết khung cảnh diễn ra vào buổi chiều."
+  },
+  {
+    "id": 47,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Khi được bạn cho mượn bút chì, em nên nói câu nào cho lịch sự?",
+    "options": ["Đưa đây cho tớ!", "Lần sau nhớ mang nhé.", "Tớ cảm ơn bạn nhiều!", "Bút này xấu quá."],
+    "answer": 2,
+    "explanation": "Khi nhận sự giúp đỡ từ người khác, ta nên nói lời cảm ơn lịch sự."
+  },
+  {
+    "id": 48,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Trong câu 'Chim hót líu lo trên cành mận trắng.', tiếng nào chỉ màu sắc?",
+    "options": ["Chim", "hót", "cành", "trắng"],
+    "answer": 3,
+    "explanation": "'Trắng' là tiếng chỉ màu sắc của hoa mận trên cành."
+  },
+  {
+    "id": 49,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Tìm dòng viết đúng quy tắc 'g/gh' và 'ng/ngh':",
+    "options": ["gà gáy, ghi nhớ, ngô nếp, nghỉ hè", "ghà gáy, gi nhớ, ngô nếp, nghỉ hè", "gà gáy, ghi nhớ, nghô nếp, ngỉ hè", "gà gáy, gi nhớ, ngô nếp, ngỉ hè"],
+    "answer": 0,
+    "explanation": "Chỉ viết 'gh, ngh' trước 'e, ê, i'; các trường hợp còn lại viết 'g, ng'."
+  },
+  {
+    "id": 50,
+    "grade": 1,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Đọc đoạn: 'Đêm ngủ ở khu bán trú, bạn nào cũng gấp chăn màn gọn gàng.' Các bạn học sinh có đức tính gì?",
+    "options": ["Hay quên", "Ngăn nắp, tự lập", "Lười biếng", "Vội vàng"],
+    "answer": 1,
+    "explanation": "Việc tự gấp chăn màn gọn gàng thể hiện tính ngăn nắp và tự lập."
+  }
+]

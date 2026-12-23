@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ đồng nghĩa là những từ có đặc điểm gì?",
+    "options": ["Có nghĩa giống nhau hoặc gần giống nhau", "Có nghĩa trái ngược nhau", "Phát âm giống nhau nhưng nghĩa khác hẳn", "Có nhiều nghĩa liên quan nhau"],
+    "answer": 0,
+    "explanation": "Từ đồng nghĩa là những từ mang nghĩa giống hoặc gần giống nhau (ví dụ: siêng năng, chăm chỉ)."
+  },
+  {
+    "id": 2,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ đồng nghĩa hoàn toàn với từ 'mẹ' là:",
+    "options": ["chị", "má", "cô", "dì"],
+    "answer": 1,
+    "explanation": "'Má', 'u', 'mạ' là những từ đồng nghĩa hoàn toàn với 'mẹ' (khác sắc thái vùng miền)."
+  },
+  {
+    "id": 3,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ đồng âm là những từ có đặc điểm gì?",
+    "options": ["Nghĩa giống nhau, âm khác nhau", "Nghĩa trái ngược nhau", "Giống nhau về âm nhưng nghĩa hoàn toàn khác nhau", "Chỉ khác nhau dấu thanh"],
+    "answer": 2,
+    "explanation": "Ví dụ: 'đậu' (hạt đậu) và 'đậu' (chim đậu trên cành)."
+  },
+  {
+    "id": 4,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Cặp từ 'đường (con đường)' và 'đường (gia vị ngọt)' thuộc loại từ nào?",
+    "options": ["Từ đồng nghĩa", "Từ trái nghĩa", "Từ đa nghĩa", "Từ đồng âm"],
+    "answer": 3,
+    "explanation": "Phát âm giống hệt nhau nhưng nghĩa không hề liên quan -> từ đồng âm."
+  },
+  {
+    "id": 5,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ đa nghĩa là từ:",
+    "options": ["Có một nghĩa gốc và một hoặc nhiều nghĩa chuyển có liên hệ với nhau", "Chỉ có một nghĩa duy nhất", "Phát âm giống nhưng nghĩa không liên quan", "Chỉ dùng trong thơ ca"],
+    "answer": 0,
+    "explanation": "Ví dụ 'mắt': mắt người (nghĩa gốc), mắt na/mắt tre (nghĩa chuyển)."
+  },
+  {
+    "id": 6,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong cụm từ 'mũi thuyền', từ 'mũi' được dùng theo nghĩa nào?",
+    "options": ["Nghĩa gốc", "Nghĩa chuyển", "Từ đồng âm", "Từ trái nghĩa"],
+    "answer": 1,
+    "explanation": "'Mũi' của người là nghĩa gốc; 'mũi thuyền' (phần nhọn phía trước) là nghĩa chuyển."
+  },
+  {
+    "id": 7,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ trái nghĩa với từ 'thành công' là:",
+    "options": ["chiến thắng", "đạt được", "thất bại", "hi vọng"],
+    "answer": 2,
+    "explanation": "Trái nghĩa với 'thành công' là 'thất bại'."
+  },
+  {
+    "id": 8,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Đại từ là từ dùng để:",
+    "options": ["Chỉ tên riêng địa lý", "Chỉ hoạt động chạy nhảy", "Nêu màu sắc sự vật", "Xưng hô hoặc thay thế cho danh từ, động từ, tính từ để tránh lặp"],
+    "answer": 3,
+    "explanation": "Ví dụ đại từ xưng hô: tôi, em, chúng ta; đại từ thay thế: nó, ấy, đó, vậy..."
+  },
+  {
+    "id": 9,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Páo rất thích đá cầu và bạn ấy chơi rất giỏi.', từ nào là đại từ thay thế?",
+    "options": ["bạn ấy", "Páo", "đá cầu", "giỏi"],
+    "answer": 0,
+    "explanation": "'Bạn ấy' dùng để thay thế cho 'Páo' nhằm tránh lặp từ."
+  },
+  {
+    "id": 10,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Kết từ (quan hệ từ) trong câu 'Trời rét đậm nhưng các bạn vẫn đi học đúng giờ.' là:",
+    "options": ["Trời", "nhưng", "vẫn", "đúng giờ"],
+    "answer": 1,
+    "explanation": "Từ 'nhưng' nối hai vế câu biểu thị quan hệ tương phản."
+  },
+  {
+    "id": 11,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Cặp kết từ nào biểu thị quan hệ nguyên nhân – kết quả?",
+    "options": ["tuy ... nhưng ...", "nếu ... thì ...", "vì ... nên ...", "không những ... mà còn ..."],
+    "answer": 2,
+    "explanation": "Cặp kết từ 'vì ... nên ...' hoặc 'do ... nên ...' nối nguyên nhân và kết quả."
+  },
+  {
+    "id": 12,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Cặp kết từ 'tuy ... nhưng ...' biểu thị quan hệ gì?",
+    "options": ["Điều kiện – kết quả", "Nguyên nhân – kết quả", "Tăng tiến", "Tương phản"],
+    "answer": 3,
+    "explanation": "'Tuy ... nhưng ...' biểu thị mối quan hệ tương phản giữa hai vế câu."
+  },
+  {
+    "id": 13,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Cặp kết từ 'không những ... mà còn ...' biểu thị quan hệ gì?",
+    "options": ["Tăng tiến", "Nguyên nhân – kết quả", "Tương phản", "Giả thiết – kết quả"],
+    "answer": 0,
+    "explanation": "'Không những ... mà còn ...' biểu thị ý tăng tiến."
+  },
+  {
+    "id": 14,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Dòng nào chỉ gồm các từ đồng nghĩa với 'bảo vệ'?",
+    "options": ["phá hoại, tàn phá", "giữ gìn, che chở, bảo tồn", "xây dựng, sáng tạo", "tìm kiếm, khám phá"],
+    "answer": 1,
+    "explanation": "'Giữ gìn, che chở, bảo tồn' đều mang ý nghĩa bảo vệ."
+  },
+  {
+    "id": 15,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu thơ 'Tre xanh / Xanh tự bao giờ', biện pháp tu từ nào được sử dụng?",
+    "options": ["So sánh", "Nhân hóa", "Điệp từ", "Nói giảm"],
+    "answer": 2,
+    "explanation": "Từ 'xanh' được lặp lại để nhấn mạnh sức sống bền bỉ của tre -> điệp từ."
+  },
+  {
+    "id": 16,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào dùng để nối các câu trong đoạn văn (liên kết câu bằng từ ngữ nối)?",
+    "options": ["bàn ghế", "con suối", "đẹp đẽ", "Tuy nhiên"],
+    "answer": 3,
+    "explanation": "'Tuy nhiên, vì vậy, hơn nữa, bên cạnh đó...' là những từ ngữ nối giúp liên kết câu."
+  },
+  {
+    "id": 17,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Học sinh khối 5 chăm chỉ học tập.', từ 'chăm chỉ' có thể thay bằng từ đồng nghĩa nào?",
+    "options": ["cần cù", "thật thà", "dũng cảm", "kiêu ngạo"],
+    "answer": 0,
+    "explanation": "'Cần cù' đồng nghĩa với 'chăm chỉ'."
+  },
+  {
+    "id": 18,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Cặp từ trái nghĩa nào thích hợp điền vào tục ngữ: 'Gần mực thì đen, gần đèn thì ...'?",
+    "options": ["tối", "sáng", "mờ", "đỏ"],
+    "answer": 1,
+    "explanation": "Câu tục ngữ hoàn chỉnh là 'Gần mực thì đen, gần đèn thì sáng'."
+  },
+  {
+    "id": 19,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ 'ăn' trong câu nào mang nghĩa gốc?",
+    "options": ["Tàu đang ăn hàng.", "Nước ăn chân.", "Em đang ăn cơm.", "Da ăn nắng."],
+    "answer": 2,
+    "explanation": "'Ăn cơm' là nghĩa gốc (đưa thức ăn vào cơ thể để nuôi sống)."
+  },
+  {
+    "id": 20,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Đại từ nào dùng để hỏi trong câu: 'Bao giờ bản mình vào mùa hoa đào nở?'",
+    "options": ["bản mình", "mùa hoa", "nở", "Bao giờ"],
+    "answer": 3,
+    "explanation": "'Bao giờ' là đại từ nghi vấn dùng để hỏi về thời gian."
+  },
+  {
+    "id": 21,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong đoạn: 'Trường Sin Suối Hồ nằm giữa núi rừng. Trường có nhiều bồn hoa địa lan đẹp.', hai câu liên kết với nhau bằng cách nào?",
+    "options": ["Lặp từ ngữ ('Trường')", "Dùng đại từ thay thế", "Dùng từ ngữ nối", "Dùng từ trái nghĩa"],
+    "answer": 0,
+    "explanation": "Từ 'Trường' được lặp lại ở đầu câu thứ hai để tạo sự liên kết."
+  },
+  {
+    "id": 22,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Câu ghép là câu như thế nào?",
+    "options": ["Không có chủ ngữ", "Do nhiều vế câu ghép lại, mỗi vế có đủ chủ ngữ – vị ngữ riêng", "Chỉ có một cụm chủ – vị", "Chỉ dùng để hỏi"],
+    "answer": 1,
+    "explanation": "Câu ghép gồm từ 2 cụm chủ ngữ – vị ngữ trở lên không bao chứa nhau."
+  },
+  {
+    "id": 23,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào chỉ người biết sống vì tập thể?",
+    "options": ["ích kỉ", "vô tâm", "nhân hậu", "bảo thủ"],
+    "answer": 2,
+    "explanation": "'Nhân hậu' chỉ tấm lòng thương người, giàu tình nghĩa."
+  },
+  {
+    "id": 24,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Điền cặp kết từ thích hợp: '... chúng ta bảo vệ rừng ... dòng suối mãi trong xanh.'",
+    "options": ["Tuy ... nhưng ...", "Mặc dù ... nhưng ...", "Không những ... mà còn ...", "Nếu ... thì ..."],
+    "answer": 3,
+    "explanation": "Cặp kết từ 'Nếu ... thì ...' biểu thị điều kiện – kết quả."
+  },
+  {
+    "id": 25,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Thành ngữ nào khuyên chúng ta đoàn kết, gắn bó?",
+    "options": ["Chung sức đồng lòng", "Ăn cháo đá bát", "Đứng núi này trông núi nọ", "Nước đến chân mới nhảy"],
+    "answer": 0,
+    "explanation": "'Chung sức đồng lòng' nói về sự đồng tâm, hợp lực."
+  },
+  {
+    "id": 26,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ 'chân' trong 'chân núi' mang nghĩa:",
+    "options": ["Nghĩa gốc", "Nghĩa chuyển", "Từ đồng âm", "Danh từ riêng"],
+    "answer": 1,
+    "explanation": "'Chân núi' chỉ phần dưới cùng của ngọn núi (nghĩa chuyển từ chân người)."
+  },
+  {
+    "id": 27,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Chiếc áo này của em rất ấm.', kết từ là từ nào?",
+    "options": ["này", "rất", "của", "ấm"],
+    "answer": 2,
+    "explanation": "Từ 'của' biểu thị quan hệ sở hữu giữa 'chiếc áo' và 'em'."
+  },
+  {
+    "id": 28,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Màu sắc nào dưới đây gợi tả vẻ đẹp bình yên của làng quê?",
+    "options": ["Đỏ rực dữ dội", "Đen kịt đáng sợ", "Xám xịt u ám", "Xanh mướt mát mắt"],
+    "answer": 3,
+    "explanation": "'Xanh mướt' gợi sức sống tươi trẻ và cảm giác bình yên."
+  },
+  {
+    "id": 29,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Cặp từ đồng âm trong tiếng Việt là:",
+    "options": ["câu cá – câu văn", "nhỏ bé – bé nhỏ", "cao lớn – thấp bé", "chậm rãi – nhanh nhẹn"],
+    "answer": 0,
+    "explanation": "'câu' trong câu cá (hoạt động bắt cá) và 'câu' trong câu văn (đơn vị ngôn ngữ) là hai từ đồng âm."
+  },
+  {
+    "id": 30,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Kết bài mở rộng trong bài văn tả cảnh thường có đặc điểm gì?",
+    "options": ["Chỉ nêu 1 câu ngắn kết thúc", "Bày tỏ thêm cảm xúc, suy nghĩ, liên tưởng sâu sắc từ cảnh đẹp", "Viết lại nguyên văn mở bài", "Liệt kê bảng số liệu"],
+    "answer": 1,
+    "explanation": "Kết bài mở rộng nêu cảm xúc, suy nghĩ hoặc lời nhắn nhủ gắn với đối tượng miêu tả."
+  },
+  {
+    "id": 31,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Từ 'đá' trong câu 'Cậu bé đá quả bóng trúng hòn đá ven đường.' là:",
+    "options": ["Từ đồng nghĩa", "Từ trái nghĩa", "Từ đồng âm", "Từ đa nghĩa"],
+    "answer": 2,
+    "explanation": "'đá' (động từ tác động bằng chân) và 'đá' (danh từ chỉ khoáng vật) là từ đồng âm."
+  },
+  {
+    "id": 32,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Câu 'Bạn Páo không chỉ học giỏi mà bạn còn tích cực giúp đỡ các bạn ở khu bán trú.' dùng cặp kết từ thể hiện quan hệ gì?",
+    "options": ["Nguyên nhân – kết quả", "Tương phản", "Điều kiện – kết quả", "Tăng tiến"],
+    "answer": 3,
+    "explanation": "Cặp kết từ 'không chỉ ... mà ... còn ...' nhấn mạnh ý tăng tiến."
+  },
+  {
+    "id": 33,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Xác định cách liên kết câu trong đoạn: 'Hoa địa lan nở rộ mỗi độ xuân về. Loài hoa ấy mang lại nguồn thu nhập cho nhiều gia đình.'",
+    "options": ["Thay thế từ ngữ ('Loài hoa ấy' thay cho 'Hoa địa lan')", "Lặp từ ngữ", "Dùng từ ngữ nối", "Dùng từ đồng âm"],
+    "answer": 0,
+    "explanation": "Cụm từ 'Loài hoa ấy' thay thế cho 'Hoa địa lan' ở câu trước giúp câu văn mạch lạc."
+  },
+  {
+    "id": 34,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Câu 'Ngoài sân, sương muối rơi nhiều. Tuy nhiên, các em vẫn hăng hái tập thể dục.' liên kết bằng cách nào?",
+    "options": ["Lặp từ ngữ", "Dùng từ ngữ nối ('Tuy nhiên')", "Thay thế từ ngữ", "Không liên kết"],
+    "answer": 1,
+    "explanation": "Từ nối 'Tuy nhiên' liên kết hai câu mang ý tương phản."
+  },
+  {
+    "id": 35,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Chọn từ đồng nghĩa thích hợp nhất điền vào chỗ chấm: 'Đoàn khách du lịch ... vẻ đẹp hùng vĩ của thác Tác Tình.'",
+    "options": ["xem xét", "nhìn trộm", "chiêm ngưỡng", "ngó nghiêng"],
+    "answer": 2,
+    "explanation": "'Chiêm ngưỡng' mang sắc thái trang trọng, ngưỡng mộ vẻ đẹp thiên nhiên."
+  },
+  {
+    "id": 36,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Trong câu 'Hạt mưa bé xíu cũng góp phần nuôi dưỡng đại ngàn xanh thẳm.', tác giả muốn nhắn nhủ bài học gì?",
+    "options": ["Mưa rất lạnh", "Rừng cần rất nhiều đá", "Hạt mưa không có ích", "Những đóng góp nhỏ bé khi tích tụ sẽ tạo nên giá trị lớn lao"],
+    "answer": 3,
+    "explanation": "Hình ảnh ẩn dụ ca ngợi sức mạnh của những đóng góp nhỏ nhưng bền bỉ."
+  },
+  {
+    "id": 37,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Từ 'chạy' trong câu nào được dùng với nghĩa chuyển?",
+    "options": ["Chiếc đồng hồ vẫn chạy rất đúng giờ.", "Con ngựa chạy nhanh trên thảo nguyên.", "Các bạn chạy thi trong sân trường.", "Bác chạy vội ra đón khách."],
+    "answer": 0,
+    "explanation": "'Đồng hồ chạy' chỉ sự hoạt động của máy móc, là nghĩa chuyển."
+  },
+  {
+    "id": 38,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Phân tích hai câu: 'Bầu trời sáng rực. Đó là dấu hiệu của một ngày nắng đẹp.' Từ 'Đó' là:",
+    "options": ["Danh từ riêng", "Đại từ thay thế", "Động từ", "Kết từ"],
+    "answer": 1,
+    "explanation": "Đại từ 'Đó' thay thế cho toàn bộ nội dung 'Bầu trời sáng rực' ở câu trước."
+  },
+  {
+    "id": 39,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Đoạn thơ: 'Đất nước như vì sao / Cứ đi lên phía trước.' có tác dụng nghệ thuật gì?",
+    "options": ["Tả trời đêm mùa đông", "Kể về chuyến du hành vũ trụ", "So sánh đất nước với vì sao sáng ngời để ca ngợi tương lai tươi đẹp", "Nhân hóa bầu trời"],
+    "answer": 2,
+    "explanation": "Phép so sánh khẳng định vẻ đẹp tỏa sáng và sức vươn lên không ngừng của đất nước."
+  },
+  {
+    "id": 40,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Câu ghép nào sử dụng đúng cặp kết từ biểu thị quan hệ điều kiện – kết quả?",
+    "options": ["Tuy trời mưa nhưng em vẫn đi học.", "Vì trời mưa nên đường trơn.", "Không những hoa đẹp mà còn thơm.", "Hễ mùa xuân về thì hoa đào lại nở rộ khắp bản."],
+    "answer": 3,
+    "explanation": "Cặp kết từ 'Hễ ... thì ...' biểu thị điều kiện – kết quả."
+  },
+  {
+    "id": 41,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Chọn câu dùng từ 'đồng hành' đúng ngữ cảnh:",
+    "options": ["Thầy cô luôn đồng hành cùng học trò trên con đường tri thức.", "Mẹ đồng hành nồi cơm trên bếp.", "Con gà đồng hành trên cành.", "Đám mây đồng hành màu xanh."],
+    "answer": 0,
+    "explanation": "'Đồng hành' nghĩa là cùng đi, cùng sát cánh và chia sẻ trên một hành trình."
+  },
+  {
+    "id": 42,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Trong câu 'Những thửa ruộng bậc thang uốn lượn như những dải lụa vàng.', từ 'như' là:",
+    "options": ["Đại từ", "Từ so sánh", "Động từ", "Tính từ"],
+    "answer": 1,
+    "explanation": "Từ 'như' nối hai vế so sánh giữa 'ruộng bậc thang' và 'những dải lụa vàng'."
+  },
+  {
+    "id": 43,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Từ nào trái nghĩa với 'tiết kiệm'?",
+    "options": ["chắt chiu", "dè sẻn", "lãng phí", "cần kiệm"],
+    "answer": 2,
+    "explanation": "Trái nghĩa với 'tiết kiệm' là 'lãng phí' (hoặc hoang phí)."
+  },
+  {
+    "id": 44,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Để tả một cơn mưa rào ở vùng cao một cách sinh động, ta nên sắp xếp ý theo trình tự nào?",
+    "options": ["Sau cơn mưa – Trước cơn mưa – Trong cơn mưa", "Trong cơn mưa – Sau cơn mưa – Trước cơn mưa", "Sau cơn mưa – Trong cơn mưa – Trước cơn mưa", "Trước cơn mưa – Trong cơn mưa – Sau cơn mưa"],
+    "answer": 3,
+    "explanation": "Trình tự thời gian tự nhiên khi tả hiện tượng thiên nhiên là Trước – Trong – Sau cơn mưa."
+  },
+  {
+    "id": 45,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Đọc câu: 'Rừng cây ôm lấy bản làng như người mẹ hiền che chở đàn con.' Câu văn sử dụng biện pháp tu từ nào?",
+    "options": ["Kết hợp cả nhân hóa và so sánh", "Chỉ có điệp từ", "Chỉ có nói quá", "Không có biện pháp tu từ"],
+    "answer": 0,
+    "explanation": "'Rừng cây ôm lấy bản làng' là nhân hóa; 'như người mẹ hiền che chở đàn con' là so sánh."
+  },
+  {
+    "id": 46,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Đọc đoạn: 'Đứng trước dòng suối Sin Suối Hồ trong vắt, ta nghe rõ tiếng đá cuội trò chuyện cùng dòng nước. Nắng sớm xuyên qua tán lá, rắc lên mặt nước hàng nghìn hạt ngọc lung linh.' Đoạn văn nổi bật nhờ nghệ thuật nào?",
+    "options": ["Liệt kê các con số khoa học", "Nhân hóa ('đá cuội trò chuyện') và ẩn dụ ('hàng nghìn hạt ngọc')", "Dùng nhiều câu hỏi tu từ", "Chỉ dùng từ đồng âm"],
+    "answer": 1,
+    "explanation": "Sự kết hợp giữa nhân hóa và ẩn dụ tạo nên bức tranh thiên nhiên trong trẻo, giàu chất thơ."
+  },
+  {
+    "id": 47,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Đoạn thơ: 'Mùa xuân đến mang theo hương mận trắng / Bản làng vui rộn rã tiếng khèn Mông / Em đến trường, lòng ấm áp chờ mong / Trang vở mới mở ra bao ước vọng.' Chủ đề chính là gì?",
+    "options": ["Miêu tả trận lũ mùa hè", "Kể về chuyến đi biển", "Vẻ đẹp mùa xuân vùng cao gắn với niềm vui đến trường và ước mơ tuổi thơ", "Nói về cách trồng ngô"],
+    "answer": 2,
+    "explanation": "Các hình ảnh hương mận trắng, tiếng khèn Mông, trang vở mới và ước vọng thể hiện trọn vẹn niềm vui mùa xuân đến trường."
+  },
+  {
+    "id": 48,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Chữa lỗi lặp từ chưa nghệ thuật trong đoạn: 'Bà em rất yêu thương em. Bà em thường kể chuyện cho em nghe. Bà em nấu cơm rất ngon.'",
+    "options": ["Xóa hết hai câu sau.", "Thêm dấu hỏi vào mỗi câu.", "Đổi 'bà em' thành 'nó'.", "Thay từ 'Bà em' ở câu 2, 3 bằng đại từ 'Bà' hoặc 'Người bà ấy' và nối mạch câu."],
+    "answer": 3,
+    "explanation": "Dùng phép thay thế từ ngữ giúp đoạn văn tự nhiên, mượt mà và không lặp từ nặng nề."
+  },
+  {
+    "id": 49,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Trong câu 'Dù đường lên bản còn xa nhưng ánh sáng tri thức vẫn từng ngày soi rọi nơi đây.', hình ảnh 'ánh sáng tri thức' mang ý nghĩa gì?",
+    "options": ["Tượng trưng cho việc học hành, giáo dục mở ra tương lai tươi sáng cho học sinh", "Ánh đèn pin vào ban đêm", "Ánh sáng mặt trời buổi trưa", "Ánh lửa ở bếp nhà sàn"],
+    "answer": 0,
+    "explanation": "'Ánh sáng tri thức' là hình ảnh ẩn dụ ca ngợi vai trò của giáo dục đối với tương lai vùng cao."
+  },
+  {
+    "id": 50,
+    "grade": 5,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Nếu muốn kết nối hai câu 'Các bạn giữ gìn khu bán trú rất sạch sẽ.' và 'Sức khỏe của các bạn luôn được đảm bảo.' thành một câu ghép biểu thị nguyên nhân – kết quả, cách viết hay nhất là:",
+    "options": ["Tuy các bạn giữ gìn khu bán trú rất sạch sẽ nhưng sức khỏe vẫn đảm bảo.", "Nhờ các bạn giữ gìn khu bán trú rất sạch sẽ nên sức khỏe của các bạn luôn được đảm bảo.", "Nếu các bạn giữ gìn khu bán trú sạch sẽ hoặc sức khỏe đảm bảo.", "Các bạn giữ gìn khu bán trú sạch sẽ và không liên quan sức khỏe."],
+    "answer": 1,
+    "explanation": "Cặp kết từ 'Nhờ ... nên ...' biểu thị nguyên nhân tích cực dẫn tới kết quả tốt đẹp."
+  }
+]

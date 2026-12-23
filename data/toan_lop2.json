@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 28 + 15 là bao nhiêu?",
+    "options": ["33", "43", "42", "53"],
+    "answer": 1,
+    "explanation": "8 + 5 = 13 (viết 3 nhớ 1); 2 + 1 = 3, thêm 1 bằng 4. Kết quả là 43."
+  },
+  {
+    "id": 2,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 64 - 27 là bao nhiêu?",
+    "options": ["37", "47", "36", "43"],
+    "answer": 0,
+    "explanation": "14 - 7 = 7 (viết 7 nhớ 1); 6 - 2 - 1 = 3. Kết quả là 37."
+  },
+  {
+    "id": 3,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 9 + 6 là:",
+    "options": ["14", "16", "15", "13"],
+    "answer": 2,
+    "explanation": "9 + 1 + 5 = 15."
+  },
+  {
+    "id": 4,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 13 - 8 là:",
+    "options": ["6", "4", "7", "5"],
+    "answer": 3,
+    "explanation": "13 - 3 = 10; 10 - 5 = 5."
+  },
+  {
+    "id": 5,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 dm bằng bao nhiêu cm?",
+    "options": ["10 cm", "100 cm", "5 cm", "1 cm"],
+    "answer": 0,
+    "explanation": "Theo bảng đơn vị đo độ dài: 1 dm = 10 cm."
+  },
+  {
+    "id": 6,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "3 dm bằng bao nhiêu cm?",
+    "options": ["13 cm", "30 cm", "300 cm", "3 cm"],
+    "answer": 1,
+    "explanation": "Vì 1 dm = 10 cm nên 3 dm = 30 cm."
+  },
+  {
+    "id": 7,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "50 cm đổi sang đơn vị dm được:",
+    "options": ["50 dm", "500 dm", "5 dm", "15 dm"],
+    "answer": 2,
+    "explanation": "10 cm = 1 dm nên 50 cm = 5 dm."
+  },
+  {
+    "id": 8,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Trong phép cộng 35 + 14 = 49, số 35 gọi là gì?",
+    "options": ["Tổng", "Số bị trừ", "Hiệu", "Số hạng"],
+    "answer": 3,
+    "explanation": "Trong phép cộng, các số cộng với nhau gọi là số hạng, kết quả gọi là tổng."
+  },
+  {
+    "id": 9,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Trong phép trừ 72 - 20 = 52, số 52 gọi là gì?",
+    "options": ["Hiệu", "Số trừ", "Số bị trừ", "Tổng"],
+    "answer": 0,
+    "explanation": "Kết quả của phép trừ được gọi là hiệu."
+  },
+  {
+    "id": 10,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 46 + 38 là:",
+    "options": ["74", "84", "82", "78"],
+    "answer": 1,
+    "explanation": "6 + 8 = 14 (viết 4 nhớ 1); 4 + 3 + 1 = 8. Kết quả là 84."
+  },
+  {
+    "id": 11,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 90 - 34 là:",
+    "options": ["66", "54", "56", "64"],
+    "answer": 2,
+    "explanation": "10 - 4 = 6 (viết 6 nhớ 1); 9 - 3 - 1 = 5. Kết quả là 56."
+  },
+  {
+    "id": 12,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Một tuần lễ có bao nhiêu ngày?",
+    "options": ["5 ngày", "6 ngày", "8 ngày", "7 ngày"],
+    "answer": 3,
+    "explanation": "Một tuần lễ gồm 7 ngày: từ Thứ Hai đến Chủ Nhật."
+  },
+  {
+    "id": 13,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Hôm nay là thứ Ba. Hỏi ngày mai là thứ mấy?",
+    "options": ["Thứ Tư", "Thứ Hai", "Thứ Năm", "Chủ Nhật"],
+    "answer": 0,
+    "explanation": "Ngày liền sau thứ Ba là thứ Tư."
+  },
+  {
+    "id": 14,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Đơn vị đo khối lượng nào dùng để cân bao gạo, quả bí?",
+    "options": ["cm", "kg", "lít", "giờ"],
+    "answer": 1,
+    "explanation": "Ki-lô-gam (kg) là đơn vị đo khối lượng."
+  },
+  {
+    "id": 15,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "14 kg + 18 kg bằng bao nhiêu?",
+    "options": ["22 kg", "34 kg", "32 kg", "28 kg"],
+    "answer": 2,
+    "explanation": "14 + 18 = 32, giữ nguyên đơn vị là kg."
+  },
+  {
+    "id": 16,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Can thứ nhất có 15 lít nước, can thứ hai có 9 lít nước. Cả hai can có bao nhiêu lít nước?",
+    "options": ["22 lít", "25 lít", "23 lít", "24 lít"],
+    "answer": 3,
+    "explanation": "Ta tính: 15 + 9 = 24 (lít)."
+  },
+  {
+    "id": 17,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Khi kim ngắn chỉ giữa số 8 và số 9, kim dài chỉ số 6 là mấy giờ?",
+    "options": ["8 giờ 30 phút (8 giờ rưỡi)", "9 giờ 30 phút", "8 giờ đúng", "6 giờ 40 phút"],
+    "answer": 0,
+    "explanation": "Kim dài chỉ số 6 là 30 phút, kim ngắn qua số 8 nên là 8 giờ 30 phút."
+  },
+  {
+    "id": 18,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Khi kim ngắn chỉ số 10, kim dài chỉ số 3 là mấy giờ?",
+    "options": ["10 giờ 30 phút", "10 giờ 15 phút", "3 giờ 10 phút", "10 giờ đúng"],
+    "answer": 1,
+    "explanation": "Kim dài chỉ số 3 tương ứng 15 phút nên đồng hồ chỉ 10 giờ 15 phút."
+  },
+  {
+    "id": 19,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Tháng nào trong năm có 30 ngày?",
+    "options": ["Tháng 1", "Tháng 3", "Tháng 4", "Tháng 5"],
+    "answer": 2,
+    "explanation": "Tháng 4, 6, 9, 11 có 30 ngày. Các tháng 1, 3, 5 có 31 ngày."
+  },
+  {
+    "id": 20,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 ngày có bao nhiêu giờ?",
+    "options": ["12 giờ", "20 giờ", "30 giờ", "24 giờ"],
+    "answer": 3,
+    "explanation": "Một ngày đêm gồm 24 giờ."
+  },
+  {
+    "id": 21,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Lớp 2A có 18 bạn nữ, số bạn nam nhiều hơn số bạn nữ 4 bạn. Số bạn nam là:",
+    "options": ["22 bạn", "14 bạn", "21 bạn", "23 bạn"],
+    "answer": 0,
+    "explanation": "Bài toán 'nhiều hơn' ta làm phép cộng: 18 + 4 = 22 (bạn)."
+  },
+  {
+    "id": 22,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Sợi dây xanh dài 25 cm, sợi dây đỏ ngắn hơn sợi dây xanh 8 cm. Sợi dây đỏ dài:",
+    "options": ["33 cm", "17 cm", "18 cm", "16 cm"],
+    "answer": 1,
+    "explanation": "Bài toán 'ngắn hơn' ta làm phép trừ: 25 - 8 = 17 (cm)."
+  },
+  {
+    "id": 23,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Hình tứ giác có mấy cạnh?",
+    "options": ["3 cạnh", "5 cạnh", "4 cạnh", "6 cạnh"],
+    "answer": 2,
+    "explanation": "Hình tứ giác là hình phẳng có 4 cạnh và 4 đỉnh."
+  },
+  {
+    "id": 24,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Đường gấp khúc ABC gồm 2 đoạn: AB = 5 cm và BC = 7 cm. Độ dài đường gấp khúc ABC là:",
+    "options": ["2 cm", "11 cm", "13 cm", "12 cm"],
+    "answer": 3,
+    "explanation": "Độ dài đường gấp khúc là tổng các đoạn: 5 + 7 = 12 (cm)."
+  },
+  {
+    "id": 25,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 57 + 23 là:",
+    "options": ["80", "70", "79", "81"],
+    "answer": 0,
+    "explanation": "7 + 3 = 10 (viết 0 nhớ 1); 5 + 2 + 1 = 8. Kết quả là 80."
+  },
+  {
+    "id": 26,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 100 - 45 là:",
+    "options": ["65", "55", "45", "54"],
+    "answer": 1,
+    "explanation": "100 - 40 = 60; 60 - 5 = 55."
+  },
+  {
+    "id": 27,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số liền trước của 60 là:",
+    "options": ["61", "50", "59", "58"],
+    "answer": 2,
+    "explanation": "60 bớt 1 còn 59."
+  },
+  {
+    "id": 28,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số lớn nhất có hai chữ số là:",
+    "options": ["90", "89", "100", "99"],
+    "answer": 3,
+    "explanation": "Số lớn nhất có hai chữ số là 99 (tiếp theo là 100 có 3 chữ số)."
+  },
+  {
+    "id": 29,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Dấu thích hợp điền vào chỗ chấm: 35 + 15 ... 50",
+    "options": ["=", "<", ">", "+"],
+    "answer": 0,
+    "explanation": "35 + 15 = 50, nên điền dấu =."
+  },
+  {
+    "id": 30,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Can đựng đầy 30 lít mật ong rừng, đã rót ra 12 lít. Trong can còn lại bao nhiêu lít?",
+    "options": ["42 lít", "18 lít", "19 lít", "22 lít"],
+    "answer": 1,
+    "explanation": "Số lít mật ong còn lại là: 30 - 12 = 18 (lít)."
+  },
+  {
+    "id": 31,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tính giá trị của dãy tính: 26 + 18 - 14 = ?",
+    "options": ["28", "32", "30", "29"],
+    "answer": 2,
+    "explanation": "26 + 18 = 44; sau đó 44 - 14 = 30."
+  },
+  {
+    "id": 32,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tính giá trị của dãy tính: 82 - 37 + 15 = ?",
+    "options": ["50", "40", "70", "60"],
+    "answer": 3,
+    "explanation": "82 - 37 = 45; sau đó 45 + 15 = 60."
+  },
+  {
+    "id": 33,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Đường gấp khúc MNPQ gồm 3 đoạn MN = 4 cm, NP = 6 cm, PQ = 5 cm. Độ dài đường gấp khúc là:",
+    "options": ["15 cm", "14 cm", "16 cm", "13 cm"],
+    "answer": 0,
+    "explanation": "4 + 6 + 5 = 15 (cm)."
+  },
+  {
+    "id": 34,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Điền dấu thích hợp: 4 dm + 20 cm ... 65 cm",
+    "options": [">", "<", "=", "-"],
+    "answer": 1,
+    "explanation": "Đổi 4 dm = 40 cm. Ta có 40 cm + 20 cm = 60 cm. Vì 60 cm < 65 cm nên điền dấu <."
+  },
+  {
+    "id": 35,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tìm số bị thiếu: ... + 27 = 62",
+    "options": ["45", "34", "35", "89"],
+    "answer": 2,
+    "explanation": "Ta lấy 62 - 27 = 35. Kiểm tra: 35 + 27 = 62."
+  },
+  {
+    "id": 36,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tìm số bị thiếu: 74 - ... = 29",
+    "options": ["55", "46", "35", "45"],
+    "answer": 3,
+    "explanation": "Ta lấy 74 - 29 = 45. Kiểm tra: 74 - 45 = 29."
+  },
+  {
+    "id": 37,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Hôm nay là thứ Năm, ngày 10. Hỏi thứ Năm tuần sau là ngày mấy?",
+    "options": ["Ngày 17", "Ngày 16", "Ngày 18", "Ngày 15"],
+    "answer": 0,
+    "explanation": "1 tuần lễ có 7 ngày nên thứ Năm tuần sau là ngày 10 + 7 = 17."
+  },
+  {
+    "id": 38,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Mỗi bao ngô cân nặng 25 kg. Hai bao ngô như thế cân nặng tất cả bao nhiêu kg?",
+    "options": ["40 kg", "50 kg", "45 kg", "55 kg"],
+    "answer": 1,
+    "explanation": "25 + 25 = 50 (kg)."
+  },
+  {
+    "id": 39,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Trường bán trú buổi sáng nấu 28 kg gạo, buổi trưa nấu nhiều hơn buổi sáng 7 kg. Buổi trưa nấu:",
+    "options": ["21 kg", "34 kg", "35 kg", "36 kg"],
+    "answer": 2,
+    "explanation": "Buổi trưa nấu: 28 + 7 = 35 (kg)."
+  },
+  {
+    "id": 40,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một mảnh đất hình tam giác có 3 cạnh lần lượt là 8 m, 9 m, 10 m. Tổng độ dài 3 cạnh là:",
+    "options": ["25 m", "26 m", "28 m", "27 m"],
+    "answer": 3,
+    "explanation": "8 + 9 + 10 = 27 (m)."
+  },
+  {
+    "id": 41,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Đồng hồ chỉ 7 giờ rưỡi sáng. Lúc 7 giờ đúng là cách đây bao nhiêu phút?",
+    "options": ["30 phút", "15 phút", "45 phút", "60 phút"],
+    "answer": 0,
+    "explanation": "7 giờ rưỡi tức là 7 giờ 30 phút, hơn 7 giờ đúng 30 phút."
+  },
+  {
+    "id": 42,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Thùng thứ nhất có 32 lít nước, ít hơn thùng thứ hai 14 lít. Thùng thứ hai có:",
+    "options": ["18 lít", "46 lít", "44 lít", "48 lít"],
+    "answer": 1,
+    "explanation": "Thùng thứ nhất ít hơn thùng thứ hai nên thùng thứ hai có: 32 + 14 = 46 (lít)."
+  },
+  {
+    "id": 43,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Dãy số nào được viết theo thứ tự giảm dần?",
+    "options": ["45, 54, 63, 72", "90, 75, 80, 60", "88, 76, 65, 52", "30, 40, 20, 10"],
+    "answer": 2,
+    "explanation": "Vì 88 > 76 > 65 > 52 nên dãy này xếp theo thứ tự giảm dần."
+  },
+  {
+    "id": 44,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Trong chuồng có 16 con gà và 24 con vịt. Gà ít hơn vịt bao nhiêu con?",
+    "options": ["40 con", "12 con", "6 con", "8 con"],
+    "answer": 3,
+    "explanation": "Ta tính hiệu: 24 - 16 = 8 (con)."
+  },
+  {
+    "id": 45,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Bỏ ra 28 chiếc áo ấm để tặng học sinh bản xa, trong kho còn lại 47 chiếc. Lúc đầu kho có:",
+    "options": ["75 chiếc", "19 chiếc", "65 chiếc", "74 chiếc"],
+    "answer": 0,
+    "explanation": "Lúc đầu trong kho có: 28 + 47 = 75 (chiếc áo ấm)."
+  },
+  {
+    "id": 46,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Tổng của hai số là 45. Nếu tăng số hạng thứ nhất thêm 8 đơn vị và giữ nguyên số hạng thứ hai thì tổng mới là:",
+    "options": ["37", "53", "52", "54"],
+    "answer": 1,
+    "explanation": "Khi một số hạng tăng thêm 8 đơn vị thì tổng cũng tăng thêm 8 đơn vị: 45 + 8 = 53."
+  },
+  {
+    "id": 47,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Hiệu của hai số là 24. Nếu giữ nguyên số bị trừ và giảm số trừ đi 6 đơn vị thì hiệu mới là:",
+    "options": ["18", "20", "30", "28"],
+    "answer": 2,
+    "explanation": "Bớt đi ở số trừ 6 đơn vị thì hiệu sẽ tăng thêm 6 đơn vị: 24 + 6 = 30."
+  },
+  {
+    "id": 48,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Từ 3 chữ số 2, 5, 8, lập được số lớn nhất có hai chữ số khác nhau là:",
+    "options": ["88", "58", "82", "85"],
+    "answer": 3,
+    "explanation": "Chọn chữ số hàng chục lớn nhất là 8, hàng đơn vị lớn nhất còn lại là 5, được số 85."
+  },
+  {
+    "id": 49,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Có 3 thùng cam: thùng A nặng 18 kg, thùng B nặng 24 kg, thùng C nặng 20 kg. Nếu chuyển 4 kg từ thùng B sang thùng A thì thùng nào nặng nhất?",
+    "options": ["Thùng A (22 kg)", "Thùng B (20 kg)", "Thùng C (20 kg)", "Ba thùng bằng nhau"],
+    "answer": 0,
+    "explanation": "Sau khi chuyển: A = 18 + 4 = 22 kg; B = 24 - 4 = 20 kg; C = 20 kg. Vậy thùng A nặng nhất."
+  },
+  {
+    "id": 50,
+    "grade": 2,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Một đường gấp khúc gồm 4 đoạn bằng nhau, mỗi đoạn dài 5 cm. Đường gấp khúc đó dài mấy dm?",
+    "options": ["20 dm", "2 dm", "1 dm", "4 dm"],
+    "answer": 1,
+    "explanation": "Tổng độ dài là: 5 + 5 + 5 + 5 = 20 (cm). Đổi 20 cm = 2 dm."
+  }
+]

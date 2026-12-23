@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào là danh từ?",
+    "options": ["núi rừng", "chạy nhảy", "tươi đẹp", "chăm chỉ"],
+    "answer": 0,
+    "explanation": "'Núi rừng' là danh từ chỉ cảnh vật thiên nhiên."
+  },
+  {
+    "id": 2,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào là danh từ riêng?",
+    "options": ["bản làng", "Sin Suối Hồ", "dòng suối", "ngọn núi"],
+    "answer": 1,
+    "explanation": "'Sin Suối Hồ' là tên riêng của một xã vùng cao tỉnh Lai Châu."
+  },
+  {
+    "id": 3,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào là động từ?",
+    "options": ["đôi dép", "sạch sẽ", "trồng cây", "màu vàng"],
+    "answer": 2,
+    "explanation": "'Trồng cây' chỉ hoạt động, là động từ."
+  },
+  {
+    "id": 4,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào là tính từ?",
+    "options": ["học sinh", "quyển sách", "đá cầu", "dũng cảm"],
+    "answer": 3,
+    "explanation": "'Dũng cảm' chỉ phẩm chất, đặc điểm -> là tính từ."
+  },
+  {
+    "id": 5,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Quy tắc viết hoa tên người và tên địa lý Việt Nam là gì?",
+    "options": ["Viết hoa chữ cái đầu của mỗi tiếng", "Chỉ viết hoa tiếng đầu tiên", "Viết hoa toàn bộ chữ cái", "Chỉ viết hoa tiếng cuối"],
+    "answer": 0,
+    "explanation": "Tên người và tên địa lý Việt Nam viết hoa chữ cái đầu của tất cả các tiếng tạo thành tên riêng đó."
+  },
+  {
+    "id": 6,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tên riêng nào dưới đây viết đúng quy tắc chính tả?",
+    "options": ["tỉnh lai châu", "Sông Đà", "hồ hoàn kiếm", "nguyễn Du"],
+    "answer": 1,
+    "explanation": "'Sông Đà' viết hoa chữ cái đầu của cả hai tiếng."
+  },
+  {
+    "id": 7,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Biện pháp nhân hóa là gì?",
+    "options": ["So sánh hai vật khác nhau", "Lặp lại nhiều lần một từ", "Gọi hoặc tả con vật, cây cối, đồ vật bằng từ ngữ dùng cho người", "Dùng nhiều dấu chấm câu"],
+    "answer": 2,
+    "explanation": "Nhân hóa làm cho sự vật trở nên gần gũi, sinh động như con người."
+  },
+  {
+    "id": 8,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Câu nào có biện pháp nhân hóa?",
+    "options": ["Hoa đào nở vào mùa xuân.", "Mặt trời chiếu sáng sân trường.", "Con suối chảy rất nhanh.", "Chị gió khẽ ru cành hoa lan ngủ."],
+    "answer": 3,
+    "explanation": "Gọi gió là 'chị' và tả gió 'ru... ngủ' là biện pháp nhân hóa."
+  },
+  {
+    "id": 9,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Các bạn học sinh đang trang trí lớp học.', chủ ngữ là:",
+    "options": ["Các bạn học sinh", "đang trang trí", "lớp học", "đang trang trí lớp học"],
+    "answer": 0,
+    "explanation": "Chủ ngữ trả lời câu hỏi 'Ai?': 'Các bạn học sinh'."
+  },
+  {
+    "id": 10,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Những chú chim sẻ hót líu lo trên mái ngói.', vị ngữ là:",
+    "options": ["Những chú chim sẻ", "hót líu lo trên mái ngói", "trên mái ngói", "chú chim sẻ"],
+    "answer": 1,
+    "explanation": "Vị ngữ nêu hoạt động của chủ ngữ: 'hót líu lo trên mái ngói'."
+  },
+  {
+    "id": 11,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Dấu gạch ngang đặt ở đầu dòng trong hội thoại có tác dụng gì?",
+    "options": ["Đánh dấu câu hỏi", "Kết thúc đoạn văn", "Đánh dấu chỗ bắt đầu lời nói của nhân vật", "Thay cho dấu phẩy"],
+    "answer": 2,
+    "explanation": "Trong đối thoại, dấu gạch ngang đầu dòng báo hiệu lời nói trực tiếp của nhân vật."
+  },
+  {
+    "id": 12,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Dấu ngoặc kép dùng để làm gì trong câu: Bác Hồ dạy: \"Non sông Việt Nam có trở nên tươi đẹp hay không...\"?",
+    "options": ["Ngăn cách các từ liệt kê", "Báo hiệu câu hỏi", "Giải thích nghĩa từ", "Dẫn lời nói trực tiếp của nhân vật"],
+    "answer": 3,
+    "explanation": "Dấu ngoặc kép đánh dấu lời nói trực tiếp được trích dẫn."
+  },
+  {
+    "id": 13,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Danh từ chung là từ dùng để gọi tên:",
+    "options": ["Một loại sự vật nói chung", "Một người cụ thể", "Một con sông cụ thể", "Một tỉnh cụ thể"],
+    "answer": 0,
+    "explanation": "Danh từ chung gọi tên một loại sự vật (ví dụ: sông, núi, học sinh)."
+  },
+  {
+    "id": 14,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Dòng nào gồm toàn động từ?",
+    "options": ["hoa, lá, cành", "chạy, nhảy, đọc", "xanh, đỏ, tím", "vui, buồn, giận"],
+    "answer": 1,
+    "explanation": "'Chạy, nhảy, đọc' đều là từ chỉ hoạt động."
+  },
+  {
+    "id": 15,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Dòng nào gồm toàn tính từ?",
+    "options": ["viết, vẽ, hát", "bàn, ghế, tủ", "nhanh nhẹn, thông minh, hiền hậu", "đi, đứng, ngồi"],
+    "answer": 2,
+    "explanation": "'Nhanh nhẹn, thông minh, hiền hậu' chỉ đặc điểm, tính chất."
+  },
+  {
+    "id": 16,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ nào là động từ chỉ trạng thái?",
+    "options": ["cái bàn", "ngọn núi", "cao lớn", "nghỉ ngơi"],
+    "answer": 3,
+    "explanation": "'Nghỉ ngơi' là động từ chỉ trạng thái."
+  },
+  {
+    "id": 17,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Từ 'nhân ái' có nghĩa là gì?",
+    "options": ["Lòng yêu thương con người", "Sự thông minh", "Sức khỏe dồi dào", "Tính cẩn thận"],
+    "answer": 0,
+    "explanation": "'Nhân' là người, 'ái' là yêu thương; 'nhân ái' là lòng yêu thương con người."
+  },
+  {
+    "id": 18,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Thành ngữ nào nói về tinh thần đoàn kết, yêu thương nhau?",
+    "options": ["Đứng núi này trông núi nọ", "Lá lành đùm lá rách", "Nước chảy đá mòn", "Đi một ngày đàng, học một sàng khôn"],
+    "answer": 1,
+    "explanation": "'Lá lành đùm lá rách' khuyên mọi người biết giúp đỡ, đùm bọc nhau lúc khó khăn."
+  },
+  {
+    "id": 19,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Câu đơn là câu có cấu tạo gồm:",
+    "options": ["Chỉ có chủ ngữ", "Chỉ có vị ngữ", "Một cụm chủ ngữ – vị ngữ", "Nhiều cụm chủ – vị ghép lại"],
+    "answer": 2,
+    "explanation": "Câu đơn gồm một cặp chủ ngữ – vị ngữ làm nòng cốt."
+  },
+  {
+    "id": 20,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Páo tặng bạn một chiếc bút.', từ 'bút' là:",
+    "options": ["Động từ", "Tính từ", "Danh từ riêng", "Danh từ chung"],
+    "answer": 3,
+    "explanation": "'Bút' là danh từ chung chỉ đồ vật."
+  },
+  {
+    "id": 21,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Đêm qua, sương mù phủ kín đồi chè.', bộ phận 'Đêm qua' là:",
+    "options": ["Trạng ngữ chỉ thời gian", "Chủ ngữ", "Vị ngữ", "Trạng ngữ chỉ nơi chốn"],
+    "answer": 0,
+    "explanation": "'Đêm qua' bổ sung thông tin về thời gian diễn ra sự việc."
+  },
+  {
+    "id": 22,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Tính từ nào chỉ mức độ cao của màu trắng?",
+    "options": ["hơi trắng", "trắng xóa", "trăng trắng", "trắng đục"],
+    "answer": 1,
+    "explanation": "'Trắng xóa' gợi sắc trắng phủ rộng và nổi bật."
+  },
+  {
+    "id": 23,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Câu tục ngữ 'Có chí thì nên' khuyên chúng ta điều gì?",
+    "options": ["Phải đi chơi nhiều", "Nên bỏ cuộc khi khó khăn", "Có ý chí, nghị lực nhất định sẽ thành công", "Chỉ cần thông minh là đủ"],
+    "answer": 2,
+    "explanation": "Câu tục ngữ đề cao vai trò của ý chí và sự kiên trì."
+  },
+  {
+    "id": 24,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Chọn từ viết đúng chính tả (phân biệt ch/tr) mang nghĩa vượt qua, giành lấy:",
+    "options": ["chinh phục", "trinh phục", "chinh phụt", "trinh phụt"],
+    "answer": 0,
+    "explanation": "'Chinh phục' viết đúng với 'ch'."
+  },
+  {
+    "id": 25,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Trong câu 'Bác trâu chăm chỉ cày ruộng.', từ 'Bác' thể hiện biện pháp gì?",
+    "options": ["Nhân hóa", "So sánh", "Điệp từ", "Nói quá"],
+    "answer": 0,
+    "explanation": "Gọi con trâu bằng từ xưng hô của người ('bác') là nhân hóa."
+  },
+  {
+    "id": 26,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Danh từ chỉ thời gian trong nhóm sau là:",
+    "options": ["bàn ghế", "buổi sáng", "cao lớn", "chạy bộ"],
+    "answer": 1,
+    "explanation": "'Buổi sáng' là danh từ chỉ đơn vị thời gian."
+  },
+  {
+    "id": 27,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Một bài văn miêu tả thường gồm mấy phần chính?",
+    "options": ["1 phần", "2 phần", "3 phần", "4 phần"],
+    "answer": 2,
+    "explanation": "Gồm 3 phần: Mở bài, Thân bài và Kết bài."
+  },
+  {
+    "id": 28,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Dấu gạch ngang trong câu 'Lai Châu – tỉnh vùng cao biên giới – có nhiều cảnh đẹp.' dùng để:",
+    "options": ["Bắt đầu lời thoại", "Liệt kê ý", "Đánh dấu câu hỏi", "Đánh dấu phần chú thích"],
+    "answer": 3,
+    "explanation": "Hai dấu gạch ngang đặt giữa câu để tách phần chú thích cho 'Lai Châu'."
+  },
+  {
+    "id": 29,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Dòng nào chứa các từ chỉ đức tính trung thực?",
+    "options": ["thật thà, ngay thẳng, chính trực", "dối trá, gian lận, lười biếng", "ồn ào, nóng nảy, vội vàng", "cao ráo, trắng trẻo, mập mạp"],
+    "answer": 0,
+    "explanation": "'Thật thà, ngay thẳng, chính trực' đều nói về lòng trung thực."
+  },
+  {
+    "id": 30,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Cơ bản",
+    "question": "Phần Mở bài gián tiếp có đặc điểm gì?",
+    "options": ["Giới thiệu ngay sự vật ở câu đầu tiên", "Nói chuyện khác có liên quan rồi mới dẫn vào sự vật cần tả", "Viết một bài thơ dài", "Không nhắc đến sự vật"],
+    "answer": 1,
+    "explanation": "Mở bài gián tiếp dẫn dắt từ một ý liên quan để tạo sự tự nhiên, hấp dẫn."
+  },
+  {
+    "id": 31,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Trong câu 'Ánh nắng mùa thu dịu dàng sưởi ấm cả sân trường.', từ nào là tính từ?",
+    "options": ["Ánh nắng", "sưởi ấm", "dịu dàng", "sân trường"],
+    "answer": 2,
+    "explanation": "'Dịu dàng' là tính từ miêu tả tính chất của ánh nắng."
+  },
+  {
+    "id": 32,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Câu 'Tiếng suối trong như tiếng hát xa' sử dụng biện pháp tu từ nào?",
+    "options": ["Nhân hóa", "Điệp từ", "Nói giảm", "So sánh"],
+    "answer": 3,
+    "explanation": "'Tiếng suối' được so sánh với 'tiếng hát xa' qua từ 'như'."
+  },
+  {
+    "id": 33,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Xác định từ loại của hai từ 'chạy' và 'nhanh' trong câu: 'Vận động viên chạy rất nhanh.'",
+    "options": ["Động từ – Tính từ", "Danh từ – Động từ", "Tính từ – Động từ", "Danh từ – Tính từ"],
+    "answer": 0,
+    "explanation": "'chạy' là động từ chỉ hoạt động; 'nhanh' là tính từ bổ nghĩa cách thức/mức độ."
+  },
+  {
+    "id": 34,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Từ nào trong câu 'Học sinh chăm chỉ rèn luyện mỗi ngày.' là động từ?",
+    "options": ["Học sinh", "chăm chỉ", "rèn luyện", "mỗi ngày"],
+    "answer": 2,
+    "explanation": "'Rèn luyện' chỉ hoạt động tự giác, thường xuyên nên là động từ."
+  },
+  {
+    "id": 35,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Dấu ngoặc kép trong câu: Bạn ấy tự hào khoe mình vừa đọc xong truyện \"Dế Mèn phiêu lưu ký\". dùng để làm gì?",
+    "options": ["Đánh dấu lời nói trực tiếp", "Ngăn cách bộ phận câu", "Đánh dấu tên một tác phẩm", "Kết thúc câu"],
+    "answer": 2,
+    "explanation": "Dấu ngoặc kép dùng để đánh dấu tên tác phẩm, sách báo, bài hát."
+  },
+  {
+    "id": 36,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Sửa lỗi viết hoa trong câu: 'em sinh ra ở xã sin suối hồ, tỉnh lai châu.'",
+    "options": ["em sinh ra ở xã Sin suối hồ, tỉnh Lai châu.", "Em sinh ra ở xã sin suối hồ, tỉnh lai châu.", "Em sinh ra ở xã Sin Suối Hồ, tỉnh lai Châu.", "Em sinh ra ở xã Sin Suối Hồ, tỉnh Lai Châu."],
+    "answer": 3,
+    "explanation": "Viết hoa đầu câu 'Em' và các tên riêng địa lý 'Sin Suối Hồ', 'Lai Châu'."
+  },
+  {
+    "id": 37,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Đọc đoạn: 'Cây đào trước lớp đứng lặng lẽ suốt mùa đông. Đến gần Tết, cây bỗng khoác lên mình tấm áo hồng rực.' Tác giả nhân hóa cây đào bằng cách nào?",
+    "options": ["Dùng từ chỉ hành động, trang phục của người (đứng lặng lẽ, khoác tấm áo)", "So sánh cây đào với mặt trời", "Kể lại câu chuyện lịch sử", "Liệt kê tên các loài hoa"],
+    "answer": 0,
+    "explanation": "Các từ 'đứng lặng lẽ', 'khoác tấm áo' vốn dành cho con người được dùng cho cây đào."
+  },
+  {
+    "id": 38,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Chủ ngữ của câu 'Trên cành cây cao, đôi chim cu gáy đang gọi nhau.' là:",
+    "options": ["Trên cành cây cao", "đôi chim cu gáy", "đang gọi nhau", "cành cây cao"],
+    "answer": 1,
+    "explanation": "'Trên cành cây cao' là trạng ngữ chỉ nơi chốn; chủ ngữ là 'đôi chim cu gáy'."
+  },
+  {
+    "id": 39,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Tìm động từ chỉ tình cảm, cảm xúc trong các từ sau:",
+    "options": ["xinh đẹp", "bông hoa", "yêu quý", "cao vút"],
+    "answer": 2,
+    "explanation": "'Yêu quý' là động từ chỉ tình cảm."
+  },
+  {
+    "id": 40,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Từ 'xanh biếc' khác gì so với từ 'xanh'?",
+    "options": ["Không có gì khác", "Chỉ màu vàng", "Là động từ", "Gợi tả mức độ xanh sâu, trong và đẹp hơn"],
+    "answer": 3,
+    "explanation": "'Xanh biếc' là tính từ gợi sắc xanh thẫm và tươi sáng hơn từ 'xanh'."
+  },
+  {
+    "id": 41,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Dòng nào chỉ gồm các danh từ trừu tượng (khái niệm)?",
+    "options": ["niềm vui, tinh thần, ý chí", "bàn, ghế, sách", "đi, chạy, hát", "xanh, đỏ, vàng"],
+    "answer": 0,
+    "explanation": "'Niềm vui, tinh thần, ý chí' là danh từ chỉ khái niệm, không cầm nắm trực tiếp được."
+  },
+  {
+    "id": 42,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Trong câu 'Những ngọn núi xanh thẳm vươn cao đón nắng sớm.', có bao nhiêu tính từ?",
+    "options": ["1 tính từ", "2 tính từ", "3 tính từ", "4 tính từ"],
+    "answer": 1,
+    "explanation": "Có 2 tính từ là 'xanh thẳm' và 'cao' (nắng sớm là cụm danh từ)."
+  },
+  {
+    "id": 43,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Câu 'Thầy giáo nói với chúng em rằng chăm học là chìa khóa mở cửa tương lai.' thuộc cách dẫn lời nói nào?",
+    "options": ["Dẫn trực tiếp", "Dẫn bằng thơ", "Dẫn gián tiếp", "Không phải lời dẫn"],
+    "answer": 2,
+    "explanation": "Câu dùng từ 'rằng', không đặt trong dấu ngoặc kép, là lời dẫn gián tiếp."
+  },
+  {
+    "id": 44,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Từ nào KHÔNG thể thay thế cho từ 'đoàn kết' trong câu 'Tập thể lớp 4A rất đoàn kết.'?",
+    "options": ["gắn bó", "đồng lòng", "hòa thuận", "chia rẽ"],
+    "answer": 3,
+    "explanation": "'Chia rẽ' trái nghĩa hoàn toàn với 'đoàn kết'."
+  },
+  {
+    "id": 45,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Thông hiểu",
+    "question": "Đoạn thơ: 'Bầu trời xanh lắm em ơi / Trái tim đất nước sáng ngời niềm tin.' gợi lên tình cảm gì?",
+    "options": ["Tình yêu quê hương đất nước và niềm lạc quan", "Sự buồn bã, tiếc nuối", "Nỗi sợ hãi", "Cơn giận dữ"],
+    "answer": 0,
+    "explanation": "Hình ảnh 'sáng ngời niềm tin' thể hiện tình yêu quê hương và sự lạc quan."
+  },
+  {
+    "id": 46,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Câu văn nào sử dụng nhân hóa kết hợp tính từ miêu tả sinh động nhất?",
+    "options": ["Gió thổi mạnh qua khe núi.", "Những giọt sương tinh nghịch khẽ đùa trên cánh hoa địa lan trắng muốt.", "Trên núi có nhiều sương mù.", "Hoa địa lan nở rất đẹp."],
+    "answer": 1,
+    "explanation": "Sương được nhân hóa ('tinh nghịch', 'khẽ đùa') kết hợp tính từ 'trắng muốt' rất gợi hình."
+  },
+  {
+    "id": 47,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Chuyển câu 'Mây nói: \"Tớ rất thích học tiếng Việt.\"' sang cách dẫn gián tiếp đúng:",
+    "options": ["Mây nói: Tớ rất thích học tiếng Việt.", "Mây nói rằng \"tớ rất thích học tiếng Việt\".", "Mây nói rằng bạn ấy rất thích học tiếng Việt.", "Mây rất thích học Toán."],
+    "answer": 2,
+    "explanation": "Khi chuyển sang dẫn gián tiếp, bỏ dấu ngoặc kép, thêm 'rằng' và đổi đại từ xưng hô 'tớ' thành 'bạn ấy'."
+  },
+  {
+    "id": 48,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Đọc đoạn: 'Giữa vùng núi đá khô cằn, mầm cây vẫn lặng lẽ vươn lên đón ánh mặt trời.' Hình ảnh mầm cây tượng trưng cho đức tính gì?",
+    "options": ["Tính nhút nhát", "Sự cẩu thả", "Tính nóng nảy", "Ý chí kiên cường, vượt khó vươn lên"],
+    "answer": 3,
+    "explanation": "Mầm cây mọc giữa nơi khô cằn biểu tượng cho nghị lực vượt khó."
+  },
+  {
+    "id": 49,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Trong bức thư thăm hỏi bạn ở xa, phần nào thường ghi 'Lời chúc sức khỏe và hẹn gặp lại'?",
+    "options": ["Phần cuối thư", "Phần đầu thư", "Phần ghi địa điểm, ngày tháng", "Phần chữ ký người đưa thư"],
+    "answer": 0,
+    "explanation": "Phần cuối thư gồm lời chúc, lời cảm ơn/hẹn gặp lại và chữ ký."
+  },
+  {
+    "id": 50,
+    "grade": 4,
+    "subject": "Tiếng Việt",
+    "level": "Vận dụng",
+    "question": "Dấu gạch ngang trong đoạn viết sau được dùng sai ở trường hợp nào?",
+    "options": ["– Chào bạn, hôm nay cậu học bài xong chưa?", "Hôm nay trời – rất đẹp – nên chúng em đi lao động.", "Các môn học em thích gồm:\n– Toán\n– Tiếng Việt", "Sông Đà – dòng sông lớn vùng Tây Bắc – rất hùng vĩ."],
+    "answer": 1,
+    "explanation": "Cụm 'rất đẹp' là vị ngữ chính của câu, không phải phần chú thích nên không tách bằng hai dấu gạch ngang."
+  }
+]

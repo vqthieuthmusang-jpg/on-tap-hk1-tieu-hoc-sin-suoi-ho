@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép nhân 6 × 7 là bao nhiêu?",
+    "options": ["42", "36", "48", "40"],
+    "answer": 0,
+    "explanation": "Theo bảng nhân 6: 6 × 7 = 42."
+  },
+  {
+    "id": 2,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép chia 56 : 8 là bao nhiêu?",
+    "options": ["6", "7", "8", "9"],
+    "answer": 1,
+    "explanation": "Vì 8 × 7 = 56 nên 56 : 8 = 7."
+  },
+  {
+    "id": 3,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép nhân 9 × 6 là:",
+    "options": ["45", "56", "54", "63"],
+    "answer": 2,
+    "explanation": "Theo bảng nhân 9: 9 × 6 = 54."
+  },
+  {
+    "id": 4,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép chia 63 : 7 là:",
+    "options": ["7", "8", "6", "9"],
+    "answer": 3,
+    "explanation": "Vì 7 × 9 = 63 nên 63 : 7 = 9."
+  },
+  {
+    "id": 5,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép nhân 4 × 8 là:",
+    "options": ["32", "28", "36", "24"],
+    "answer": 0,
+    "explanation": "Theo bảng nhân 4: 4 × 8 = 32."
+  },
+  {
+    "id": 6,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép chia 27 : 3 là:",
+    "options": ["8", "9", "7", "6"],
+    "answer": 1,
+    "explanation": "3 × 9 = 27 nên 27 : 3 = 9."
+  },
+  {
+    "id": 7,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1/3 của 18 quả mận là mấy quả mận?",
+    "options": ["3 quả", "9 quả", "6 quả", "5 quả"],
+    "answer": 2,
+    "explanation": "Ta lấy 18 : 3 = 6 (quả mận)."
+  },
+  {
+    "id": 8,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1/5 của 35 quyển vở là mấy quyển vở?",
+    "options": ["5 quyển", "6 quyển", "8 quyển", "7 quyển"],
+    "answer": 3,
+    "explanation": "Ta lấy 35 : 5 = 7 (quyển vở)."
+  },
+  {
+    "id": 9,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép nhân 24 × 3 là:",
+    "options": ["72", "62", "74", "68"],
+    "answer": 0,
+    "explanation": "3 × 4 = 12 (viết 2 nhớ 1); 3 × 2 = 6, thêm 1 bằng 7. Kết quả là 72."
+  },
+  {
+    "id": 10,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép nhân 123 × 2 là:",
+    "options": ["244", "246", "236", "248"],
+    "answer": 1,
+    "explanation": "Nhân lần lượt từng hàng từ phải sang trái: 123 × 2 = 246."
+  },
+  {
+    "id": 11,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép chia 84 : 4 là:",
+    "options": ["20", "22", "21", "12"],
+    "answer": 2,
+    "explanation": "8 : 4 = 2; 4 : 4 = 1. Vậy 84 : 4 = 21."
+  },
+  {
+    "id": 12,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép chia 369 : 3 là:",
+    "options": ["132", "122", "133", "123"],
+    "answer": 3,
+    "explanation": "3 : 3 = 1; 6 : 3 = 2; 9 : 3 = 3. Kết quả là 123."
+  },
+  {
+    "id": 13,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Gấp số 8 lên 4 lần ta được:",
+    "options": ["32", "12", "24", "40"],
+    "answer": 0,
+    "explanation": "Gấp lên 4 lần là nhân với 4: 8 × 4 = 32."
+  },
+  {
+    "id": 14,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Giảm số 42 đi 6 lần ta được:",
+    "options": ["36", "7", "6", "8"],
+    "answer": 1,
+    "explanation": "Giảm đi 6 lần là chia cho 6: 42 : 6 = 7."
+  },
+  {
+    "id": 15,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Trong phép chia có dư cho 5, số dư lớn nhất có thể là:",
+    "options": ["5", "6", "4", "3"],
+    "answer": 2,
+    "explanation": "Số dư luôn bé hơn số chia. Với số chia là 5, số dư lớn nhất là 4."
+  },
+  {
+    "id": 16,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Chu vi hình vuông có cạnh 6 cm là:",
+    "options": ["12 cm", "36 cm", "18 cm", "24 cm"],
+    "answer": 3,
+    "explanation": "Chu vi hình vuông = độ dài cạnh × 4 = 6 × 4 = 24 (cm)."
+  },
+  {
+    "id": 17,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Chu vi hình chữ nhật có chiều dài 8 cm và chiều rộng 5 cm là:",
+    "options": ["26 cm", "13 cm", "40 cm", "21 cm"],
+    "answer": 0,
+    "explanation": "Chu vi = (8 + 5) × 2 = 13 × 2 = 26 (cm)."
+  },
+  {
+    "id": 18,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Hình chữ nhật có mấy góc vuông?",
+    "options": ["2 góc vuông", "4 góc vuông", "3 góc vuông", "1 góc vuông"],
+    "answer": 1,
+    "explanation": "Hình chữ nhật có 4 đỉnh và cả 4 góc đều là góc vuông."
+  },
+  {
+    "id": 19,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Tìm x biết: x × 6 = 48",
+    "options": ["6", "7", "8", "9"],
+    "answer": 2,
+    "explanation": "Muốn tìm thừa số chưa biết, lấy tích chia cho thừa số kia: x = 48 : 6 = 8."
+  },
+  {
+    "id": 20,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Tìm x biết: x : 4 = 9",
+    "options": ["32", "28", "40", "36"],
+    "answer": 3,
+    "explanation": "Muốn tìm số bị chia, lấy thương nhân với số chia: x = 9 × 4 = 36."
+  },
+  {
+    "id": 21,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 m bằng bao nhiêu cm?",
+    "options": ["100 cm", "10 cm", "1000 cm", "50 cm"],
+    "answer": 0,
+    "explanation": "1 m = 10 dm = 100 cm."
+  },
+  {
+    "id": 22,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 kg bằng bao nhiêu gam (g)?",
+    "options": ["100 g", "1000 g", "10 g", "500 g"],
+    "answer": 1,
+    "explanation": "Theo đơn vị đo khối lượng: 1 kg = 1000 g."
+  },
+  {
+    "id": 23,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "1 lít (l) bằng bao nhiêu mi-li-lít (ml)?",
+    "options": ["10 ml", "100 ml", "1000 ml", "200 ml"],
+    "answer": 2,
+    "explanation": "1 lít = 1000 mi-li-lít."
+  },
+  {
+    "id": 24,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Giá trị của biểu thức 15 + 4 × 5 là:",
+    "options": ["95", "24", "40", "35"],
+    "answer": 3,
+    "explanation": "Thực hiện nhân trước, cộng sau: 4 × 5 = 20; 15 + 20 = 35."
+  },
+  {
+    "id": 25,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Giá trị của biểu thức 40 - 18 : 2 là:",
+    "options": ["31", "11", "32", "22"],
+    "answer": 0,
+    "explanation": "Thực hiện chia trước, trừ sau: 18 : 2 = 9; 40 - 9 = 31."
+  },
+  {
+    "id": 26,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số tròn trăm liền sau số 300 là:",
+    "options": ["310", "400", "200", "500"],
+    "answer": 1,
+    "explanation": "Đếm thêm 100 từ 300 ta được 400."
+  },
+  {
+    "id": 27,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Mỗi bàn học có 2 học sinh. Hỏi 9 bàn học có bao nhiêu học sinh?",
+    "options": ["11 học sinh", "16 học sinh", "18 học sinh", "20 học sinh"],
+    "answer": 2,
+    "explanation": "Số học sinh là: 2 × 9 = 18 (học sinh)."
+  },
+  {
+    "id": 28,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Có 45 cái bút chì chia đều vào 9 hộp. Mỗi hộp có:",
+    "options": ["4 cái", "6 cái", "7 cái", "5 cái"],
+    "answer": 3,
+    "explanation": "Mỗi hộp có số bút chì là: 45 : 9 = 5 (cái)."
+  },
+  {
+    "id": 29,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép nhân 105 × 4 là:",
+    "options": ["420", "402", "440", "410"],
+    "answer": 0,
+    "explanation": "4 × 5 = 20 (viết 0 nhớ 2); 4 × 0 = 0 thêm 2 là 2; 4 × 1 = 4. Kết quả 420."
+  },
+  {
+    "id": 30,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép chia 240 : 6 là:",
+    "options": ["30", "40", "50", "60"],
+    "answer": 1,
+    "explanation": "24 : 6 = 4 nên 240 : 6 = 40."
+  },
+  {
+    "id": 31,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tính giá trị biểu thức: (24 + 16) : 5 = ?",
+    "options": ["6", "7", "8", "9"],
+    "answer": 2,
+    "explanation": "Tính trong ngoặc trước: 24 + 16 = 40; sau đó 40 : 5 = 8."
+  },
+  {
+    "id": 32,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tìm số dư của phép chia 47 : 6.",
+    "options": ["2", "3", "4", "5"],
+    "answer": 3,
+    "explanation": "6 × 7 = 42; 47 - 42 = 5. Vậy 47 : 6 = 7 dư 5."
+  },
+  {
+    "id": 33,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tìm thành phần chưa biết: 63 : x = 7",
+    "options": ["9", "8", "7", "6"],
+    "answer": 0,
+    "explanation": "Muốn tìm số chia, lấy số bị chia chia cho thương: x = 63 : 7 = 9."
+  },
+  {
+    "id": 34,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một mảnh vườn hình chữ nhật có chiều dài 14 m, chiều rộng 8 m. Chu vi mảnh vườn là:",
+    "options": ["22 m", "44 m", "42 m", "112 m"],
+    "answer": 1,
+    "explanation": "Chu vi mảnh vườn = (14 + 8) × 2 = 22 × 2 = 44 (m)."
+  },
+  {
+    "id": 35,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Khung ảnh hình vuông có chu vi 36 cm. Độ dài một cạnh khung ảnh là:",
+    "options": ["6 cm", "8 cm", "9 cm", "12 cm"],
+    "answer": 2,
+    "explanation": "Độ dài cạnh = Chu vi : 4 = 36 : 4 = 9 (cm)."
+  },
+  {
+    "id": 36,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Lớp 3A có 18 chậu hoa lan, lớp 3B có gấp đôi số chậu của lớp 3A. Cả hai lớp có bao nhiêu chậu hoa?",
+    "options": ["36 chậu", "48 chậu", "50 chậu", "54 chậu"],
+    "answer": 3,
+    "explanation": "Lớp 3B có: 18 × 2 = 36 (chậu). Cả hai lớp có: 18 + 36 = 54 (chậu)."
+  },
+  {
+    "id": 37,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Bác Dở hái được 48 kg chè xanh, bác bán đi 1/4 số chè đó. Bác còn lại bao nhiêu kg chè?",
+    "options": ["36 kg", "12 kg", "32 kg", "44 kg"],
+    "answer": 0,
+    "explanation": "Số chè đã bán: 48 : 4 = 12 (kg). Còn lại: 48 - 12 = 36 (kg)."
+  },
+  {
+    "id": 38,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tính giá trị biểu thức: 120 × 3 - 85 = ?",
+    "options": ["285", "275", "265", "355"],
+    "answer": 1,
+    "explanation": "120 × 3 = 360; 360 - 85 = 275."
+  },
+  {
+    "id": 39,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Điền dấu thích hợp: 25 × 4 ... 300 : 3",
+    "options": ["<", ">", "=", "+"],
+    "answer": 2,
+    "explanation": "25 × 4 = 100 và 300 : 3 = 100 nên hai vế bằng nhau."
+  },
+  {
+    "id": 40,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Bình nước nóng có 2 lít nước, rót ra 650 ml. Trong bình còn lại:",
+    "options": ["1250 ml", "1450 ml", "1550 ml", "1350 ml"],
+    "answer": 3,
+    "explanation": "Đổi 2 lít = 2000 ml. Còn lại: 2000 - 650 = 1350 (ml)."
+  },
+  {
+    "id": 41,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một chuyến xe chở được 5 người. Cần chở 23 bạn học sinh đi thi thì cần ít nhất mấy chuyến xe?",
+    "options": ["5 chuyến", "4 chuyến", "6 chuyến", "3 chuyến"],
+    "answer": 0,
+    "explanation": "23 : 5 = 4 (dư 3). Còn dư 3 bạn vẫn cần thêm 1 chuyến xe nữa, tổng cộng ít nhất 5 chuyến."
+  },
+  {
+    "id": 42,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Buổi sáng cửa hàng bán 135 kg gạo, buổi chiều bán ít hơn buổi sáng 28 kg. Cả hai buổi bán:",
+    "options": ["107 kg", "242 kg", "245 kg", "252 kg"],
+    "answer": 1,
+    "explanation": "Buổi chiều bán: 135 - 28 = 107 (kg). Cả hai buổi: 135 + 107 = 242 (kg)."
+  },
+  {
+    "id": 43,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Đoạn thẳng AB dài 24 cm. Điểm M là trung điểm của đoạn thẳng AB. Độ dài đoạn AM là:",
+    "options": ["6 cm", "8 cm", "12 cm", "48 cm"],
+    "answer": 2,
+    "explanation": "Trung điểm chia đoạn thẳng thành 2 phần bằng nhau: 24 : 2 = 12 (cm)."
+  },
+  {
+    "id": 44,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Một gói đường nặng 500 g. Hỏi 4 gói đường như thế nặng mấy ki-lô-gam?",
+    "options": ["4 kg", "2000 kg", "1 kg", "2 kg"],
+    "answer": 3,
+    "explanation": "4 × 500 = 2000 (g). Đổi 2000 g = 2 kg."
+  },
+  {
+    "id": 45,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Nhiệt độ buổi sáng ở Sin Suối Hồ là 12°C, buổi trưa tăng thêm 7°C. Buổi trưa nhiệt độ là:",
+    "options": ["19°C", "18°C", "5°C", "20°C"],
+    "answer": 0,
+    "explanation": "12 + 7 = 19 (°C)."
+  },
+  {
+    "id": 46,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Một hình chữ nhật có chiều dài 12 cm, chiều rộng bằng 1/3 chiều dài. Chu vi hình chữ nhật đó là:",
+    "options": ["16 cm", "32 cm", "48 cm", "24 cm"],
+    "answer": 1,
+    "explanation": "Chiều rộng là 12 : 3 = 4 (cm). Chu vi = (12 + 4) × 2 = 32 (cm)."
+  },
+  {
+    "id": 47,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "An nghĩ ra một số. Nếu lấy số đó chia cho 4 rồi cộng với 15 thì được 27. Số An nghĩ là:",
+    "options": ["12", "3", "48", "42"],
+    "answer": 2,
+    "explanation": "Tính ngược: 27 - 15 = 12; sau đó 12 × 4 = 48."
+  },
+  {
+    "id": 48,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Có 24 quyển vở chia vào các túi, mỗi túi 4 quyển. Nếu có thêm 12 quyển vở nữa thì xếp được tất cả mấy túi?",
+    "options": ["6 túi", "8 túi", "10 túi", "9 túi"],
+    "answer": 3,
+    "explanation": "Tổng số vở: 24 + 12 = 36 (quyển). Số túi: 36 : 4 = 9 (túi)."
+  },
+  {
+    "id": 49,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Trong chuồng có gà và thỏ. Đếm được 12 cái đầu và 32 cái chân. Hỏi có mấy con thỏ?",
+    "options": ["4 con thỏ", "8 con thỏ", "6 con thỏ", "5 con thỏ"],
+    "answer": 0,
+    "explanation": "Giả sử tất cả là gà (2 chân): 12 × 2 = 24 (chân). Số chân thiếu: 32 - 24 = 8. Mỗi con thỏ hơn gà 2 chân nên số thỏ = 8 : 2 = 4 (con)."
+  },
+  {
+    "id": 50,
+    "grade": 3,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Người ta rào xung quanh vườn hoa hình vuông cạnh 9 m. Biết họ để lối đi rộng 2 m không rào. Độ dài hàng rào cần làm là:",
+    "options": ["36 m", "34 m", "32 m", "38 m"],
+    "answer": 1,
+    "explanation": "Chu vi vườn hoa là: 9 × 4 = 36 (m). Trừ lối đi 2 m: 36 - 2 = 34 (m)."
+  }
+]

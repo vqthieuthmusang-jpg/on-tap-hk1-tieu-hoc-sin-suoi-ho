@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số liền sau của số 7 là số nào?",
+    "options": ["6", "8", "9", "5"],
+    "answer": 1,
+    "explanation": "Đếm thêm 1 từ số 7 ta được số 8. Vậy số liền sau của 7 là 8."
+  },
+  {
+    "id": 2,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số liền trước của số 10 là số nào?",
+    "options": ["9", "8", "11", "7"],
+    "answer": 0,
+    "explanation": "Bớt đi 1 từ số 10 ta được số 9. Vậy số liền trước của 10 là 9."
+  },
+  {
+    "id": 3,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 4 + 5 là bao nhiêu?",
+    "options": ["8", "10", "9", "7"],
+    "answer": 2,
+    "explanation": "4 cộng 5 bằng 9."
+  },
+  {
+    "id": 4,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 9 - 3 là bao nhiêu?",
+    "options": ["5", "7", "4", "6"],
+    "answer": 3,
+    "explanation": "9 trừ 3 bằng 6."
+  },
+  {
+    "id": 5,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số nào bé nhất trong các số: 8, 3, 6, 5?",
+    "options": ["3", "5", "6", "8"],
+    "answer": 0,
+    "explanation": "Sắp xếp từ bé đến lớn: 3, 5, 6, 8. Số bé nhất là 3."
+  },
+  {
+    "id": 6,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số nào lớn nhất trong các số: 12, 19, 15, 11?",
+    "options": ["12", "19", "15", "11"],
+    "answer": 1,
+    "explanation": "Trong các số có 2 chữ số đều bắt đầu bằng 1 chục, số 19 có 9 đơn vị là lớn nhất."
+  },
+  {
+    "id": 7,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Dấu thích hợp điền vào chỗ chấm: 6 ... 8 là:",
+    "options": [">", "=", "<", "+"],
+    "answer": 2,
+    "explanation": "Số 6 bé hơn số 8 nên ta điền dấu < (6 < 8)."
+  },
+  {
+    "id": 8,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Trên bàn có 3 cái bát và 4 cái thìa. Hỏi có tất cả bao nhiêu cái bát và cái thìa?",
+    "options": ["6", "8", "5", "7"],
+    "answer": 3,
+    "explanation": "Ta làm phép cộng: 3 + 4 = 7 (cái)."
+  },
+  {
+    "id": 9,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 10 - 6 là:",
+    "options": ["4", "5", "3", "6"],
+    "answer": 0,
+    "explanation": "10 bớt 6 còn 4."
+  },
+  {
+    "id": 10,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 12 + 4 là:",
+    "options": ["15", "16", "17", "14"],
+    "answer": 1,
+    "explanation": "2 cộng 4 bằng 6, giữ nguyên 1 chục, ta được 16."
+  },
+  {
+    "id": 11,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 18 - 5 là:",
+    "options": ["12", "14", "13", "11"],
+    "answer": 2,
+    "explanation": "8 trừ 5 bằng 3, giữ nguyên 1 chục, ta được 13."
+  },
+  {
+    "id": 12,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số 15 gồm mấy chục và mấy đơn vị?",
+    "options": ["5 chục và 1 đơn vị", "1 chục và 0 đơn vị", "5 chục và 0 đơn vị", "1 chục và 5 đơn vị"],
+    "answer": 3,
+    "explanation": "Chữ số 1 ở hàng chục, chữ số 5 ở hàng đơn vị nên 15 gồm 1 chục và 5 đơn vị."
+  },
+  {
+    "id": 13,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Đọc số 40 là gì?",
+    "options": ["Bốn mươi", "Bốn", "Bốn mươi không", "Không mươi bốn"],
+    "answer": 0,
+    "explanation": "Số 40 gồm 4 chục và 0 đơn vị, đọc là bốn mươi."
+  },
+  {
+    "id": 14,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số 'hai mươi bảy' được viết là:",
+    "options": ["72", "27", "207", "26"],
+    "answer": 1,
+    "explanation": "Hai mươi bảy gồm 2 chục và 7 đơn vị, viết là 27."
+  },
+  {
+    "id": 15,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Hình nào có 3 cạnh và 3 góc?",
+    "options": ["Hình vuông", "Hình tròn", "Hình tam giác", "Hình chữ nhật"],
+    "answer": 2,
+    "explanation": "Hình tam giác có 3 cạnh và 3 góc."
+  },
+  {
+    "id": 16,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Cái đĩa đựng cơm trưa bán trú thường có dạng hình gì?",
+    "options": ["Hình tam giác", "Hình vuông", "Hình chữ nhật", "Hình tròn"],
+    "answer": 3,
+    "explanation": "Cái đĩa có đường viền cong khép kín, thường có dạng hình tròn."
+  },
+  {
+    "id": 17,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Viên xúc xắc có dạng khối gì?",
+    "options": ["Khối lập phương", "Khối hộp chữ nhật", "Hình vuông", "Hình tròn"],
+    "answer": 0,
+    "explanation": "Viên xúc xắc có 6 mặt đều là hình vuông bằng nhau, đó là khối lập phương."
+  },
+  {
+    "id": 18,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Hộp phấn của cô giáo có 6 mặt là hình chữ nhật. Đó là khối gì?",
+    "options": ["Khối lập phương", "Khối hộp chữ nhật", "Hình chữ nhật", "Hình tam giác"],
+    "answer": 1,
+    "explanation": "Vật có các mặt là hình chữ nhật như hộp phấn, viên gạch có dạng khối hộp chữ nhật."
+  },
+  {
+    "id": 19,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Khi kim ngắn chỉ số 7, kim dài chỉ số 12 là mấy giờ?",
+    "options": ["12 giờ", "6 giờ", "7 giờ", "8 giờ"],
+    "answer": 2,
+    "explanation": "Kim dài chỉ số 12 là giờ đúng, kim ngắn chỉ số 7 nên lúc đó là 7 giờ."
+  },
+  {
+    "id": 20,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Bé đi ngủ lúc kim ngắn chỉ số 9 và kim dài chỉ số 12. Bé đi ngủ lúc mấy giờ?",
+    "options": ["10 giờ", "8 giờ", "12 giờ", "9 giờ"],
+    "answer": 3,
+    "explanation": "Kim ngắn chỉ số 9, kim dài chỉ số 12 nên là 9 giờ."
+  },
+  {
+    "id": 21,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 7 + 0 là:",
+    "options": ["7", "0", "8", "6"],
+    "answer": 0,
+    "explanation": "Số nào cộng với 0 cũng bằng chính số đó: 7 + 0 = 7."
+  },
+  {
+    "id": 22,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 8 - 8 là:",
+    "options": ["8", "0", "1", "2"],
+    "answer": 1,
+    "explanation": "Một số trừ đi chính nó luôn bằng 0: 8 - 8 = 0."
+  },
+  {
+    "id": 23,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số cần điền vào chỗ chấm: 3 + ... = 10 là:",
+    "options": ["6", "8", "7", "5"],
+    "answer": 2,
+    "explanation": "Ta có 3 cộng 7 bằng 10 nên số cần điền là 7."
+  },
+  {
+    "id": 24,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Nhà Páo có 6 con gà, mẹ mua thêm 3 con gà nữa. Nhà Páo có tất cả mấy con gà?",
+    "options": ["8 con gà", "7 con gà", "10 con gà", "9 con gà"],
+    "answer": 3,
+    "explanation": "Số gà nhà Páo có tất cả là: 6 + 3 = 9 (con gà)."
+  },
+  {
+    "id": 25,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Mây hái được 10 quả mận, Mây cho em 4 quả. Mây còn lại mấy quả mận?",
+    "options": ["6 quả", "5 quả", "7 quả", "4 quả"],
+    "answer": 0,
+    "explanation": "Mây còn lại số quả mận là: 10 - 4 = 6 (quả)."
+  },
+  {
+    "id": 26,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Đếm tiếp từ 58: 58, 59, ..., 61. Số cần điền là:",
+    "options": ["50", "60", "62", "70"],
+    "answer": 1,
+    "explanation": "Số đứng ngay sau 59 và ngay trước 61 là 60."
+  },
+  {
+    "id": 27,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số 3 chục được viết là:",
+    "options": ["3", "13", "30", "33"],
+    "answer": 2,
+    "explanation": "3 chục là 30."
+  },
+  {
+    "id": 28,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Chiếc khăn quàng hình vuông có 4 cạnh như thế nào?",
+    "options": ["2 cạnh dài, 2 cạnh ngắn", "Không bằng nhau", "Chỉ có 3 cạnh bằng nhau", "4 cạnh bằng nhau"],
+    "answer": 3,
+    "explanation": "Hình vuông có 4 cạnh có độ dài bằng nhau."
+  },
+  {
+    "id": 29,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Kết quả của phép tính 5 + 5 là:",
+    "options": ["10", "9", "11", "8"],
+    "answer": 0,
+    "explanation": "5 cộng 5 bằng 10."
+  },
+  {
+    "id": 30,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Cơ bản",
+    "question": "Số lớn hơn 14 và bé hơn 16 là số nào?",
+    "options": ["13", "15", "17", "14"],
+    "answer": 1,
+    "explanation": "Dãy số liên tiếp là 14, 15, 16. Số ở giữa là 15."
+  },
+  {
+    "id": 31,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tính giá trị của dãy tính: 2 + 5 + 3 = ?",
+    "options": ["9", "8", "10", "11"],
+    "answer": 2,
+    "explanation": "Tính từ trái sang phải: 2 + 5 = 7, sau đó 7 + 3 = 10."
+  },
+  {
+    "id": 32,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tính giá trị của dãy tính: 10 - 3 - 4 = ?",
+    "options": ["4", "2", "5", "3"],
+    "answer": 3,
+    "explanation": "10 - 3 = 7, sau đó 7 - 4 = 3."
+  },
+  {
+    "id": 33,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Điền dấu thích hợp: 4 + 3 ... 9 - 1",
+    "options": ["<", ">", "=", "+"],
+    "answer": 0,
+    "explanation": "Ta có 4 + 3 = 7 và 9 - 1 = 8. Vì 7 < 8 nên điền dấu <."
+  },
+  {
+    "id": 34,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Điền dấu thích hợp: 10 - 4 ... 3 + 3",
+    "options": ["<", "=", ">", "-"],
+    "answer": 1,
+    "explanation": "Ta có 10 - 4 = 6 và 3 + 3 = 6 nên hai vế bằng nhau, điền dấu =."
+  },
+  {
+    "id": 35,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Số cần điền vào ô trống: ... - 4 = 5",
+    "options": ["8", "10", "9", "1"],
+    "answer": 2,
+    "explanation": "Vì 9 - 4 = 5 nên số cần điền là 9."
+  },
+  {
+    "id": 36,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Kết quả của phép tính 8 + 5 là bao nhiêu?",
+    "options": ["12", "14", "11", "13"],
+    "answer": 3,
+    "explanation": "Tách 5 = 2 + 3. Ta có 8 + 2 = 10, 10 + 3 = 13."
+  },
+  {
+    "id": 37,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Kết quả của phép tính 14 - 6 là bao nhiêu?",
+    "options": ["8", "7", "9", "6"],
+    "answer": 0,
+    "explanation": "Tách 6 = 4 + 2. Ta có 14 - 4 = 10, 10 - 2 = 8."
+  },
+  {
+    "id": 38,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Lớp 1A xếp được 6 chậu hoa địa lan ở bên trái và 5 chậu bên phải sân trường. Hỏi có tất cả bao nhiêu chậu hoa?",
+    "options": ["10 chậu", "11 chậu", "12 chậu", "9 chậu"],
+    "answer": 1,
+    "explanation": "Số chậu hoa địa lan có tất cả là: 6 + 5 = 11 (chậu)."
+  },
+  {
+    "id": 39,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Trong rổ có 15 quả cam, các bạn lớp bán trú đã ăn hết 5 quả. Còn lại bao nhiêu quả cam?",
+    "options": ["9 quả", "11 quả", "10 quả", "8 quả"],
+    "answer": 2,
+    "explanation": "Số quả cam còn lại là: 15 - 5 = 10 (quả)."
+  },
+  {
+    "id": 40,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Sắp xếp các số 17, 9, 20, 12 theo thứ tự từ bé đến lớn:",
+    "options": ["20, 17, 12, 9", "9, 17, 12, 20", "12, 9, 17, 20", "9, 12, 17, 20"],
+    "answer": 3,
+    "explanation": "Số 9 bé nhất, tiếp đến 12, 17 và lớn nhất là 20."
+  },
+  {
+    "id": 41,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tính: 9 + 4 - 3 = ?",
+    "options": ["10", "11", "9", "12"],
+    "answer": 0,
+    "explanation": "9 + 4 = 13, sau đó 13 - 3 = 10."
+  },
+  {
+    "id": 42,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Đồng hồ chỉ 8 giờ đúng. 2 giờ nữa đồng hồ sẽ chỉ mấy giờ?",
+    "options": ["9 giờ", "10 giờ", "11 giờ", "6 giờ"],
+    "answer": 1,
+    "explanation": "8 giờ thêm 2 giờ nữa là 10 giờ đúng."
+  },
+  {
+    "id": 43,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Dãy số nào được xếp đúng theo quy luật đếm thêm 10?",
+    "options": ["10, 15, 20, 25", "10, 30, 40, 60", "20, 30, 40, 50", "10, 12, 14, 16"],
+    "answer": 2,
+    "explanation": "20 thêm 10 được 30, thêm 10 được 40, thêm 10 được 50."
+  },
+  {
+    "id": 44,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Tính: 16 - 4 + 2 = ?",
+    "options": ["12", "13", "15", "14"],
+    "answer": 3,
+    "explanation": "16 - 4 = 12, sau đó 12 + 2 = 14."
+  },
+  {
+    "id": 45,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Thông hiểu",
+    "question": "Số nào có 7 chục và 3 đơn vị?",
+    "options": ["73", "37", "70", "10"],
+    "answer": 0,
+    "explanation": "Chữ số 7 ở hàng chục, chữ số 3 ở hàng đơn vị viết là 73."
+  },
+  {
+    "id": 46,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Lan có 6 bút chì. Lan cho Bình 2 bút chì rồi mẹ lại mua thêm cho Lan 5 bút chì nữa. Bây giờ Lan có mấy bút chì?",
+    "options": ["8 bút chì", "9 bút chì", "10 bút chì", "7 bút chì"],
+    "answer": 1,
+    "explanation": "6 - 2 = 4 (bút chì), sau đó 4 + 5 = 9 (bút chì)."
+  },
+  {
+    "id": 47,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Có 10 bạn xếp thành một hàng dọc. Đứng trước A Páo có 4 bạn. Hỏi đứng sau A Páo có mấy bạn?",
+    "options": ["6 bạn", "4 bạn", "5 bạn", "3 bạn"],
+    "answer": 2,
+    "explanation": "Trừ 4 bạn đứng trước và chính A Páo (1 bạn): 10 - 4 - 1 = 5 (bạn)."
+  },
+  {
+    "id": 48,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Số bé nhất có hai chữ số giống nhau là số nào?",
+    "options": ["10", "22", "12", "11"],
+    "answer": 3,
+    "explanation": "Các số có hai chữ số giống nhau là 11, 22, 33,... Số bé nhất là 11."
+  },
+  {
+    "id": 49,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Dùng 2 que tính và ghép với 1 que tính khác có thể xếp được hình tam giác. Nếu xếp 2 hình tam giác rời nhau thì cần mấy que tính?",
+    "options": ["6 que tính", "5 que tính", "4 que tính", "7 que tính"],
+    "answer": 0,
+    "explanation": "Mỗi hình tam giác cần 3 que tính. Hai hình rời nhau cần 3 + 3 = 6 (que tính)."
+  },
+  {
+    "id": 50,
+    "grade": 1,
+    "subject": "Toán",
+    "level": "Vận dụng",
+    "question": "Số cần điền vào chỗ chấm để phép tính đúng: 7 + 5 = 10 + ... là:",
+    "options": ["3", "2", "1", "4"],
+    "answer": 1,
+    "explanation": "Ta có 7 + 5 = 12. Mà 10 + 2 = 12 nên số cần điền là 2."
+  }
+]
